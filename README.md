@@ -1,6 +1,8 @@
-[![循水而行 · 地理学简史，点击下载一分钟先导片](title.jpg)](https://github.com/jdciencnk24/where-the-water-leads/raw/refs/heads/main/trailer.mp4)
+[![循水而行 · 地理学简史，点击下载完整正片](title.jpg)](https://github.com/jdciencnk24/where-the-water-leads/releases/download/v1.0.0/01-Film-Headphones.mp4)
 
 # 循水而行 · Where the Water Leads
+
+**[完整正片 ↓　09′53″ · 100 MB](https://github.com/jdciencnk24/where-the-water-leads/releases/download/v1.0.0/01-Film-Headphones.mp4)　 ·　 [版本与下载索引](DOWNLOADS.md)　 ·　 [制作工作台](STUDIO.md)**
 
 **[一分钟先导片 ↓](https://github.com/jdciencnk24/where-the-water-leads/raw/refs/heads/main/trailer.mp4)　 ·　 [影片与制作材料 ↓](https://github.com/jdciencnk24/where-the-water-leads/releases)　 ·　 [127 个镜头的出处](shots.csv)　 ·　 [署名及许可](CREDITS.md)**
 
@@ -19,6 +21,10 @@
 ![云南元阳，巡水人及其倒影为动画合成。](fields.jpg)
 
 ## 看电影
+
+[耳机听完三部影片 · 15′40″ · 40 MB](https://github.com/jdciencnk24/where-the-water-leads/releases/download/v1.0.0/08-Programme-Audio.m4a)　 ·　 [放映厅、字幕、海报和镜头表](https://github.com/jdciencnk24/where-the-water-leads/releases/download/v1.0.0/10-Screening-Room.zip)
+
+想直接研究一个镜头，可以先[打开巡水人的 Blender 试镜工程](STUDIO.md)。动作、配乐、模拟和手册的制作文件按工序收在[源码包](https://github.com/jdciencnk24/where-the-water-leads/raw/refs/heads/main/27-Studio-Sources.zip)和[数据包](https://github.com/jdciencnk24/where-the-water-leads/raw/refs/heads/main/28-Production-Data.zip)里。
 
 在 [Releases](https://github.com/jdciencnk24/where-the-water-leads/releases) 里展开 **Assets**，选择需要的影片。GitHub 的 **Code → Download ZIP** 提供这一页的资料、预告、字幕和工具。大文件单独放在 Releases 中。
 
@@ -52,6 +58,8 @@
 ## English
 
 *Where the Water Leads* traces a history of geography through water. It begins with footprints on a vanished lakeshore. It ends at a wooden divider in the rice terraces of Yunnan, where a finger’s width can change how much water reaches the next field.
+
+[Full film for headphones](https://github.com/jdciencnk24/where-the-water-leads/releases/download/v1.0.0/01-Film-Headphones.mp4) · [Download options](DOWNLOADS.md) · [Studio files](STUDIO.md)
 
 [Watch the one-minute trailer](https://github.com/jdciencnk24/where-the-water-leads/raw/refs/heads/main/trailer.mp4) · [Browse film downloads and production files](https://github.com/jdciencnk24/where-the-water-leads/releases) · [English subtitles](film.en.srt) · [Credits & individual licences](CREDITS.md)
 

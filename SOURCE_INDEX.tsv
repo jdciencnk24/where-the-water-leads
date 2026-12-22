@@ -1,0 +1,1104 @@
+path	bytes	purpose	review_before_running	local_imports	omitted_local_imports
+work/abramis.py	10476	Common bream. Units are multiples of standard length, not total length. X aft. Z dorsal. Shape drawings informed by the Aral column of Table II, FAO Fisheries Synopsis…	read first		
+work/actorreview.py	1171		read first	gaitlab,storage	
+work/aerialrefs.py	6916	Reader and reel records for the revised aerial shots, linked to measurement projects. No document below is queried at playback time.	read first	storage	
+work/afterrain.py	4153	Contact, cast shadow, and ray reflections of a figure at the bund. Auxiliary passes are computed from the real animated triangles.	read first	terracewalk	
+work/alexandria.py	8452	Alexandria, portico near the great harbour. A visual hypothesis only. Instrument for the geometric demonstration is continuous between all shots.	read first	cine,harbour,linen,olive,scenes,stages	
+work/alexandria1.py	7078	Alexandria, portico near the great harbour. A visual hypothesis only. Instrument for the geometric demonstration is continuous between all shots.	read first	cine,harbour,scenes,stages	
+work/alexandria3.py	7489	Alexandria, portico near the great harbour. A visual hypothesis only. Instrument for the geometric demonstration is continuous between all shots.	read first	cine,harbour,olive,scenes,stages	
+work/alexatlas.py	3037	Instruments in the screening room. Coordinates in scan pixels, y down. For the interpolation the ink of place marks is withheld until the end. Use a small local planar…	read first	alexread	
+work/alexlens.py	2405	Shared shooting plan on the third African sheet, 24 fps.	processes / file operations / dynamic code		
+work/alexread.py	1832	Survey of the register on NLI 990024964670205171 (9276 by 6813). Read endpoints at the frame; the red dot is not a control point.	read first	storage	
+work/alluvium.py	29824	A lower Mesopotamian landscape. The river geometry and building plots are invented. Channel dimensions follow Eridu survey; the town is a composite.	read first	cine,scenes,weir	
+work/altitude.py	4544	Shutter and sampling for the aerial photography. Every sample advances the camera, foreground, atmosphere and boats together. Filtering is performed in approximately li…	read first	gypsumflight,lens,mountainriver,sierra,storage	
+work/anchorage.py	7920	Imagined disembarkation, Norman Sicily. Real distant heights, no surveyed port plan.	read first	alluvium,cine,gulls,latina,quay,scenes,shoremen,voyager	
+work/anchorboard.py	2992	Lock all the guide stills to their frames in the final movie. The image with the charcoal line is chosen just before the point leaves the wood.	processes / file operations / dynamic code	brook,brookunit,cut,sluice,storage,windroom	
+work/andesmist.py	8556	Advection and single scattering over the Andes. World in metres. Every ray is clipped at the first Cycles intersection, projected with the same physical camera.	read first	ecscope,lens,storage	
+work/anglescan.py	1465	Inspect two lenses with the exact wide negative. No file can be promoted here.	read first	fordlab,windroom	
+work/animtrace.py	1133		read first	soundstage	
+work/aperture.py	1538		read first	editvoice,narrate	
+work/aperturegrid.py	1286	Oblique world-space margins of a working table while the model stays in frame. For placing blades in the foreground, outside the shell marks.	read first		
+work/aral_read.py	2815	Validate dated images in the release master against the originals observed by MODIS.	read first	cut,projection	
+work/arcab.py	1786		read first	arcdensity,faintlight	
+work/arcdemo.py	1490		read first	arcdensity,faintlight	
+work/arcdensity.py	1444	The floating point test exposures bypass an 8-bit intermediate only on the map compositing surfaces. Aim for a continuous fade in the radial matte.	processes / file operations / dynamic code	printfilm,rushes,storage,tenbit	
+work/arcgraph.py	1959	Data displayed by the optional loupe for the falling water close-up. Position comes from the evaluated Blender scene. It is not inferred from the brightness of an out-o…	read first	bankset,brook,brookfloat,cut,fallreview,storage	
+work/arcproof.py	3055	Check that each re-encoded exposure is the one at the same position on the 4:4:4 master. On the Mandarin print, look above the caption plate and test its glyphs separat…	read first	reelmatch,voltage	
+work/areca.py	9382	Cross sections and handmade plant-fibre lashings, in millimetres.	read first	cine,islands,storage	
+work/argent.py	17010	Shading of a school of Abramis brama in the North Aral Sea.	read first	abramis,hyaline,silvercurrent,storage,wisp	
+work/astromatch.py	928		read first	firstsky,grade,rushes,titler	
+work/astronomy.py	13119	Earth cinematography and the geometric argument of Eratosthenes. Coordinates inside the astronomy overlay are measured in image heights; +Y up.	read first	lens	
+work/atalog.py	1266	Catalogue of open historical scans.	read first		grab
+work/atelier.py	5043	Public guide and Blender share a book of six production stills. The UVs, world lights, textures and camera are specific to each set. The simple study and the film share…	read first	cut,storage	
+work/atlasbend.py	3084	A continuous sphere-to-sheet transition. First bring the equator to the viewer's horizon. Then advance the back edge symmetrically to either side. Keeping the split on…	read first	indicatrix	
+work/auditorium.py	2671	Check six channel print in a virtual listening room using SADIE II D1 HRIRs. Measurement files University of York 2018, Apache license 2.0. https://www.york.ac.uk/sadie…	read first	gallery	
+work/axischeck.py	2013		read first	cut,firstsky,wandering	
+work/bankset.py	5124	Shelf and sound table for the sequence of the notched log.	read first	brook,charcoalsound,windroom	
+work/basaltclay.py	3407	Generate a fracturing normal-and-roughness field from two CC0 scans. No sediment colours are transposed from the material samples. Map texture coordinates in the local…	read first	storage	
+work/basinlayers.py	3603	Georeferenced input survey. Keep survey values separate from the light, vegetation appearance, wind, shipping and terrace simulations in mountainriver. All arrays point…	read first	storage	
+work/baywatch.py	1412	End-to-end CPU blocking check. No high resolution textures. Same camera.	read first	anchorage,cine,latina	
+work/beamlook.py	1075	Compare the worn charcoal line and the four fingers in the final grade.	read first	brook,cut,handstudy,hatch,storage	
+work/bearingcontrol.py	2080	Compare both cuts along the rhumb line. No geographic resampling of the photographed map. The only changed image element is the legend.	read first	crossingtrace,cut,reels,storage,titler	
+work/bearingneg.py	1401	Bind the new legend to the original photographic plates on the same volume.	read first	brook,cut,windroom	
+work/bearingpair.py	1708	Test the Mercator heading in the HD master against a single Lanczos downsample of the approved full-size exposure. Keeping HD at its display pitch avoids penalising it…	read first	crossingtrace,editions	
+work/bearingswap.py	4279	Archive the prior navigation legend and verify source attribution before selecting a new one. Reprinting this title changes two shots in reel E2. Run after A1 and J1 le…	processes / file operations / dynamic code	bearingcontrol,contactprint,crossingtrace,cut,northlight,reelmatch,reels,ridgeprint,thirdlight,titler	
+work/bedhouse.py	3427	Full scene-linear hand insert. Every band uses the same aperture, time, normal and albedo layers as the wide and macro water photographs. The original cast and the old…	read first	brook,brookfloat,brookunit,flowscan,handstudy,spillbox	
+work/bedrock.py	2344	Fine outcrop and ice information for the mountain close-up. Independent of the lighting of the film. This is not a height model. Estimate directions and the strength of…	read first	sierrafield	
+work/bitter.py	4769	BM 92687, a reading in reflected light. Coordinates follow the visible incisions on Osama S. M. Amin's photograph. The breaks are intentional. The lines are modern aids…	read first	cine,scenes,scribelens	
+work/blueprint.py	2475		read first	setinventory	
+work/boardpose.py	3028	Meter-space action for two working figures. Hand targets on tools, one suspended between two hands and the second pivoted on a rowlock.	read first		
+work/boatyard.py	5319	Centre-line survey and superposition on the working projection, 1580 px across. Distinct lines may share an apparent endpoint or disappear under a shell. Heights and fa…	read first	capearl,storage	
+work/boneyard.py	1568	Build a bounded depth rig for the hulls at Moynaq. Film space only.	read first	storage	
+work/bookglobe.py	7971	Time cues and geographical reference points for the optional companion globe. Times coincide with the printed frame list; appearance in the film is distinct from the ge…	read first	cut,storage	
+work/booklet/alexandria.js	7754	Companion template			
+work/booklet/basin.css	3715	Companion template			
+work/booklet/basin.js	11801	Companion template			
+work/booklet/brook.css	8228	Companion template			
+work/booklet/brook.js	16824	Companion template			
+work/booklet/brook.md	3645	Companion template			
+work/booklet/chronicle.css	5150	Companion template			
+work/booklet/chronicle.html	1298	Companion template			
+work/booklet/chronicle.js	3364	Companion template			
+work/booklet/crossing.css	1859	Companion template			
+work/booklet/crossing.js	11124	Companion template			
+work/booklet/earthglass.css	5792	Companion template			
+work/booklet/earthglass.html	2024	Companion template			
+work/booklet/earthglass.js	12325	Companion template			
+work/booklet/exhibit.css	25489	Companion template			
+work/booklet/footfalls.css	6714	Companion template			
+work/booklet/footfalls.html	3920	Companion template			
+work/booklet/footfalls.js	8707	Companion template			
+work/booklet/gardenheard.txt	2265	Companion template			
+work/booklet/gnomon.js	3643	Companion template			
+work/booklet/harbour.css	1332	Companion template			
+work/booklet/harbour.js	12570	Companion template			
+work/booklet/house.css	19671	Companion template			
+work/booklet/house.html	12582	Companion template			
+work/booklet/house.js	13272	Companion template			
+work/booklet/housedeck.js	3335	Companion template			
+work/booklet/housephones.js	9107	Companion template			
+work/booklet/houseroll.css	5386	Companion template			
+work/booklet/houseroll.js	5405	Companion template			
+work/booklet/juneatelier.txt	3381	Companion template			
+work/booklet/junepiano.css	8024	Companion template			
+work/booklet/junepiano.html	3315	Companion template			
+work/booklet/junepiano.js	8870	Companion template			
+work/booklet/lakelight.txt	4518	Companion template			
+work/booklet/lenses.js	19262	Companion template			
+work/booklet/listening.css	3153	Companion template			
+work/booklet/listening.html	607	Companion template			
+work/booklet/listening.js	5596	Companion template			
+work/booklet/lobby.md	20674	Companion template			
+work/booklet/manuscript.css	2366	Companion template			
+work/booklet/manuscript.js	11701	Companion template			
+work/booklet/monsoon.css	902	Companion template			
+work/booklet/monsoon.html	731	Companion template			
+work/booklet/mud.css	5256	Companion template			
+work/booklet/mud.html	3102	Companion template			
+work/booklet/mud.js	6538	Companion template			
+work/booklet/northerly.js	7017	Companion template			
+work/booklet/notebook.css	10013	Companion template			
+work/booklet/notebook.html	2812	Companion template			
+work/booklet/notebook.js	9984	Companion template			
+work/booklet/outro.css	3390	Companion template			
+work/booklet/outro.js	2740	Companion template			
+work/booklet/projection.js	16871	Companion template			
+work/booklet/proofplate.html	1360	Companion template			
+work/booklet/rain.css	18764	Companion template			
+work/booklet/rain.html	16028	Companion template			
+work/booklet/rainaccess.txt	2541	Companion template			
+work/booklet/rainflight.js	8080	Companion template			
+work/booklet/rainloupe.css	2715	Companion template			
+work/booklet/rainloupe.html	1634	Companion template			
+work/booklet/rainloupe.js	1551	Companion template			
+work/booklet/rainpin.css	3855	Companion template			
+work/booklet/rainpin.html	3505	Companion template			
+work/booklet/rainpin.js	3722	Companion template			
+work/booklet/rainscreen.js	12191	Companion template			
+work/booklet/rainsection.js	3768	Companion template			
+work/booklet/rainveil.css	6367	Companion template			
+work/booklet/rainveil.html	3334	Companion template			
+work/booklet/rainveil.js	6227	Companion template			
+work/booklet/riverclay.js	7508	Companion template			
+work/booklet/riverheard.txt	1913	Companion template			
+work/booklet/sandglass.css	1536	Companion template			
+work/booklet/sandglass.js	7457	Companion template			
+work/booklet/sixviews.txt	6921	Companion template			
+work/booklet/stele.css	1311	Companion template			
+work/booklet/stele.js	15411	Companion template			
+work/booklet/street.css	7276	Companion template			
+work/booklet/street.html	4658	Companion template			
+work/booklet/street.js	7004	Companion template			
+work/booklet/study.css	6174	Companion template			
+work/booklet/study.html	3124	Companion template			
+work/booklet/study.js	9730	Companion template			
+work/booklet/theatre.html	13647	Companion template			
+work/booklet/traces.css	3411	Companion template			
+work/booklet/traces.html	1408	Companion template			
+work/booklet/traces.js	2814	Companion template			
+work/booklet/turnstreet.css	3110	Companion template			
+work/booklet/turnstreet.html	2231	Companion template			
+work/booklet/turnstreet.js	3398	Companion template			
+work/booklet/wave.js	7295	Companion template			
+work/booklet/workshop.css	3825	Companion template			
+work/booklet/workshop.html	2942	Companion template			
+work/booklet/workshop.js	2766	Companion template			
+work/booklet/雨水暗房.txt	5374	Companion template			
+work/booktest.py	736		processes / file operations / dynamic code	observatory	
+work/bookwake.py	2161	Mejit map. Sample the film's branch travel time fields for the exhibit.	read first	lens,storage,wakepass	
+work/bookwaters.py	4689	The H3 camera looking vertically down. A north-up, undistorted local UTM view. 88 x 66 D8 cells. Every rainfall position is checked against the same graph used to illum…	read first	cartridge,littleriver,observatory	
+work/bowrain.py	2254	World-space beads and dark flecks on the wave face.	read first	cine,storage	
+work/boxtest.py	2326	Outlier and frame registration test for the replacement exposure.	read first	storage	
+work/breakwater.py	9302	Roads along the river. Align drawn centrelines with a locally smoothed terrain. Locations (c) OpenStreetMap contributors. www.openstreetmap.org/copyright. These are sil…	read first	cine,spans	
+work/brine.py	5280	Contact marks in paint. A capillary band above the wet keel; downward ferrous oxide stains originating at the hawse and the foot of each port.	read first	cine,mooring,quay	
+work/brink.c	1721	Numerical source			
+work/broad.py	26861	Broad Street, 1854. A dramatic evocation, not a survey. +X along Broad Street towards the brewery, +Y into the row with no.18. Masses and openings on the opposite front…	read first	cine,passers,scenes,setdress,storage,waggon	
+work/brook.py	3313	Shared arithmetic of three independent takes, SI units. Ideal steady free overflow, rectangular equal-sill throats. The numerical ledger is evaluated before adding scen…	read first	storage	
+work/brookbind.py	4104	Bring the fixed takes into the existing slider experiment. No change to timed chapters, archival sources, or the main cut.	read first	hatch,thirdlight	
+work/brookflight.py	4418	Photograph short bursts of synchronous exposures. The air, water and leaves are repeatable, even through the shutter before and after the cut.	processes / file operations / dynamic code	brook,brookfloat,brookunit,handcall	
+work/brookfloat.py	5410	The falling sheet on a full floating point sensor. Record, then develop. Use the albedo and normal passes from each exposure for accurate OIDN. No subsequent time filte…	processes / file operations / dynamic code	brook,spillbox,windroom	
+work/brooklens.py	4831	Two close lenses for the short insert, world coordinates measured in metres. No common move with the uncut, locked-off comparison used by the audience.	read first	brook,cine	
+work/brookunit.py	3724	Short, restartable photographic bursts on the private comparison set. A take may stop at the commit guard without losing any developed plate.	processes / file operations / dynamic code	brook,handcall	
+work/bsbatch.py	1339		read first	storage	grab
+work/buildsets.py	1182	Prepare, isolate and verify a revised six-set cinematography collection. Output stays here for a final visual comparison before delivery.	processes / file operations / dynamic code	atelier,comparehouse,intermission	
+work/cabinet.py	12500	Instruments, light and historical leaves for the Mediterranean and Andes sequences.	read first	cine,codices,scenes	
+work/cadence.py	2456	Find pulldown, frozen frames, cuts and alternating motion in the reel scans.	read first	contactprint	
+work/calibrate_text.py	2327		processes / file operations / dynamic code	cuebook	
+work/calpi.py	11885	A field work surface between high sierra and cloud forest. The autograph is Berlin, Nachl. Alexander von Humboldt, Tagebücher VII bb/c, digital image 512. Only the draw…	read first	cine,codices,octave,scenes	
+work/camber.py	4157	On camera, painted fabric, seams, points and a breeze in the top cloth. All deformations are cached cloth solves from luff.c, local to the spar.	read first	cine,pennon,sailwork	
+work/cameraproof.py	3859	Print the full-size dailies with the same grade as the feature. Use free-standing parameter overrides. Never alter the public reel list.	read first	altitude,cut,grade,gypsumflight,lens,rushes,storage	
+work/canalstudy.py	1466		processes / file operations / dynamic code	editions,printfilm,register	
+work/canoe.py	21428	Crossing swell. Interpretation, not a reproduction of a particular canoe or voyage. Asymmetric sides, float and sennit attachment based on A. Spoehr, Majuro, fig. 26 an…	read first	cine,pelagic,sailing,storage	
+work/canopus.py	5615	C10. Finding a place in a numerical catalogue without using today's Greenwich longitude. Native marks on Tertia Affrice tabula, Eran Laor, National Library of Israel 99…	read first	alexlens,cine,codices,storage	
+work/canopycity.py	1530	Simplified crown clusters selected from the multispectral mosaic. Tree forms illustrative. Avoiding vertical triangles on bare river edges.	read first	confluence,cqcity	
+work/canopytest.py	1156	Smooth sky, moving mist and the lower forest get separate motion tests.	read first	flicker	
+work/capearl.py	1279	Manual landmark board for tracing the direction of the 30 cowries, Library of Congress 2010586182. Coordinate labels refer to the working grid.	read first	storage	
+work/capillary.py	2954	Interaction at the visible starboard shoulder, with the identical ship and water surfaces used for the picture. Local approximation to run-up; surface contact, vertical…	read first	moor,storage	
+work/capsule.py	5559	Time-aligned direction interpolation, then overlap-add dynamic binaural convolution. 48 kHz. Source coordinates azimuth in degrees (positive left), elevation in degrees…	read first		
+work/carrierinputs.py	590		read first		
+work/carry.py	10442	Field jacket, straw hat, hoe and creel. Hand-sewn geometry for a small backlit working figure viewed from above. Cloth and accessories are driven by the same deforming…	read first	figures,gaitlab,terracewalk	
+work/cartridge.py	16674	Screen-printed hills. The survey grid, masks and structures keep their projection. Fine pigment reticulation makes the relief legible at the close end of the track. Ver…	read first	headcam	
+work/castproof.py	3731	Offline mask & silhouette preflight at the live camera. Diagnostic only.	read first	lens,storage	
+work/casts.py	3773	Hand-annotated footprints, for interpretive shallow relief only. Coordinates on a quarter-resolution copy of the USGS photograph. No survey control, no inferred numeric…	read first		
+work/catchdeck.py	5749	Weather, deck equipment and the catch. Paint trails are tied to steel plates. The wet coating is evaluated in world height, so it moves as the hull rolls.	read first	brine,cine,mooring,onboard,quay,sailwork	
+work/celestial.py	3237	Match the highlight pattern in the camera plate to the Milky Way. Only rotate the view and change the focal length. Stars are never warped.	read first	crosslight,firstsky	
+work/chalk.py	2423	Pair the 2020 1 m laser survey with the 2020 60 cm USDA NIR survey. Only use the latter for deriving sparse plant cover and the hardpan masks. Tops of dunes can shift b…	read first	storage	playascan
+work/change.py	9020	Water and time. Real NASA data on a single registered grid. The 1960 line is a generalized trace from EO, not a statistical mask.	read first	astronomy,lens	
+work/charcoalsound.py	4024	Close microphone for the wood insert. Contact times derived from the animation. Excitation expressed in travel, held to the length of the charcoal line in the scene. Re…	read first	dub,foley	
+work/chartmaker.py	1250		processes / file operations / dynamic code	leeward	
+work/chasing.py	7504	Wet bream, late spring. Texture coordinates follow the lateral line of the 3-D animal in abramis.Form. This is generated material, not a photograph. Each exposed part o…	read first	abramis,storage	
+work/checkbody.py	1050	Measure swept tool clearance, joint reach and the travel of the blade.	read first	boardpose	
+work/checkfilm.py	3638	Measure pace, exposure and frame-to-frame motion at quarter size. Dissolves and known archive cuts reported separately from new scene cuts.	read first	cut	
+work/checkpack.py	954		read first	cyanotype	
+work/checkpoints.py	649		read first	observatory	
+work/checksubprints.py	761		read first	editmeasure	
+work/checktext.py	1412	Lossless, separate test for visibly present ASS on each display frame.	read first	cuebook,listencues,observatory	
+work/chronicle.py	20730	The forty dates. Each incident is paired with a distinct frame of the colour-timed film. Separate the subject of a film scene from a comparison. Dates refer to identifi…	read first	cut,guidewords,storage	
+work/cine.py	11983	Physical camera, material and stage functions for the film.	read first		
+work/cinemaaudit.py	4247	Compare DCP pixels to the 10-bit 4:4:4 images *before* print conversion. The comparator decodes Rec.1886 and inverses XYZ independently in float. It is never connected…	read first	cinemaproof	
+work/cinemaclose.py	5459	An optical bench for exceptionally detailed originals. Always retain the initial 13,350-dot alarm, then look at ALL the pixels on flagged frames, including chroma avera…	read first	cinemaledger	
+work/cinemacopy.py	8299	Rewrap successive locally authored, unencrypted sections as one single self-contained original picture/sound reel. No generation loss is accepted. Every 12-bit codestre…	read first	cinemaproof,cinemastock	cinemahouse
+work/cinemadoc.py	5784	Generate a separate projectionist's cue sheet after copy verification.	read first		cinemaroom
+work/cinemaears.py	8969	One 48 kHz / 24-bit six-channel stage master, without the small-screen limiter. Dry narration stays in centre. Preserve the original six streams, with a slower set of p…	processes / file operations / dynamic code	cinemapool,cinemastock	
+work/cinemagraph.py	8368	Side-by-side tests of DCP picture encodings and preparation of the cinema positive directly from the 10-bit 4:4:4 printing masters.	read first	cinemastock,reels	
+work/cinemaledger.py	7118	Screen release test. Independently unroll the FFV1 4:4:4 intermediate and the final DCP. For every frame, compare rectangular grids at the same sensor positions. Check…	read first	cinemaaudit,cinemacopy,cinemagraph	
+work/cinemaparade.py	6777	Exhibit the complete picture in seven bounded darkroom passes. Every image comes from the final grade. Each 4K positive is registered against the RGB stock before retir…	processes / file operations / dynamic code	cinemagraph,cinemaledger,cinemaproof,cinemastock,reels	cinemahouse
+work/cinemapool.py	7108	Special sounds bound to the water clock in the actual 3D exposures. Use the descending crossing of a nominal pool elevation, not a judgement of when a specular disappea…	read first	brook,cinemastock,cut,dropmatch,weirproof	
+work/cinemaproof.py	7203	Technical inspection in addition to the libdcp verifier. Check complete image sequence, reconstruct registered RGB light values from the screen XYZ, compare the calibra…	processes / file operations / dynamic code	cinemastock	cinemahouse
+work/cinemarelief.py	3455	Second review of local optical errors on highly detailed plates. Only after a full regular quality run, all marked frames individually decoded and examined in linear li…	read first	cinemaledger	
+work/cinemasight.py	5756	Bridge between the actual deliverables. Read by frame number from the printed AVC and the published single-reel JPEG 2000 MXF. For every line use the shot with the wors…	read first	cinemaaudit,editions,lowerthird,readlight,traces	cinemaroom
+work/cinemasplice.py	4755	Independent full-length cinema soundtrack from final continuous mix. Use the first local DCP rewrap only for the image. Feed audio directly from the PCM master and do n…	processes / file operations / dynamic code	cinemacopy	
+work/cinemastock.py	7373	Screening strip: leading neutral sensitometry and six separate sound leaders followed by exactly 120 frames from the selected sunset negative. The leaders are for calib…	processes / file operations / dynamic code	editions,storage	
+work/cinemawind.py	2047	Compare 8 slice workers / 6 picture workers to the two approved press tests before committing any master sequence. Source content stays read-only.	read first	cinemagraph,cinemaledger	
+work/claypage.py	5746	A slow overview of the page turn. The selected lines are ink on the same deforming surface, not a projection redrawn from the screen position.	read first	cyanotype,foldpath	
+work/cloudbase.py	4806	Conservative colour recovery of the last 23 frames before lettering. Film still bears its specks and softened optics. Emulsion damage suppressed only if the fleck diffe…	read first	cut,highflight,reversal,workingcut	
+work/cloudscarf.py	7806	Advection and single scattering over the Andes. World in metres. Every ray is clipped at the first Cycles intersection, projected with the same physical camera.	read first	ecscope,lens,storage	
+work/clusia.py	13665	Patches of high Andean forest and Festuca/Calamagrostis-dominated páramo. Metres relative to 3600 m above sea level. Vegetation simulation, not individual surveyed trees.	read first	cine,cypress,ecscope,scenes,storage	
+work/clusters.py	2478	Modern, illustrative re-analysis. KDE in British National Grid coordinates. The kernel sums deaths per land area in the digitised sample, with no population denominator…	read first		
+work/codices.py	30804	Prop making for the illuminated atlas, the chart table, and the surveyor's room.	read first	cine,islands,scenes,soho	
+work/compareedits.py	1661	Read 127 independently rendered Blender PNG files, compare their framing and shot timing to the same frame of the camera master.	read first	contactprint,editlist,lastlight,voltage	
+work/comparehouse.py	937		read first	atelier	
+work/confluence.py	1967	Confluence of the Jialing and Yangtze. UTM coordinates relative to the quay.	read first	storage	
+work/contactprint.py	5177	Scan master reels at the actual titles and effects pass. No GPU render.	read first	checkfilm,cut	
+work/cores.py	6573	Carpenter's tools. The moving mark lies on the surface of the log, even over chips in the grain.	read first	cine,cypress,scenes,weir	
+work/cornice.py	3299	The mountain wake. Procedure for generating an airborne sheet of drifting snow over a crescent on the upper ridge. World coordinates in kilometres. Wind, turbulence, se…	read first		
+work/coupled.py	2277	Clasp around a shared contact point with interleaved flexing digits.	read first	figures	
+work/cqaudition.py	784	Display the confluence flights with their grade and captions.	read first	stills,titler	
+work/cqcity.py	7840	Footprints around Chaotianmen. XY east and north, m from 48RXT quay.	read first	confluence	
+work/cqroads.py	1525	Process the openly licensed OpenStreetMap streets, clipped to our view.	read first	confluence	
+work/cqvis.py	1033		read first	confluence	
+work/creel.py	10045	Net and mirror. Late sunshine reflected by a landed silver bream. For the short macro insert in the Aral sequence. A miniature simulation at three scene units to a metr…	read first	abramis,cine,netshelf,silk,storage,wetmotion	
+work/crosscheck.py	2300	Independent reference: PROJ's spherical geodesic forward solver and an inverse solution for every short leg on each of the two paths.	processes / file operations / dynamic code	northatlantic	
+work/crossingtrace.py	2070	Check against the approved 4K viewfinder, including map drift under the text.	read first	editions,storage,thirdlight	
+work/crosslight.py	4946	Cold emulsion. Recompose the visible stars over NASA SVS's unresolved Milky Way with stellar colours from Johnson B-V and an extended PSF for the central few magnitudes…	read first	wandering	
+work/cuebook.py	3082	Projection and sidecar text. All source times are on the 24fps exposure grid.	read first	editions	
+work/curtain.py	519	Enhanced one-minute montage. Render independently of the trailer already in use.	read first	editions,exhibit,lastlight,reprise	
+work/cut.py	12689	Shot list for 循水而行. Timebase 1/24. The dissolve starts on next cut. All crop positions refer to the unrotated camera negative, origin top left.	read first	storage	
+work/cutbanks.py	17016	World-space access, lens, light and atmospheric transport for the mountain shots. Distances are metres, with solar height measured above the horizon.	read first		
+work/cuticle.py	1932	Local coordinates on the surface of the Artec scan. All positions are in the coordinates of the right-hand adaptation. No biometrics are evaluated or estimated from any…	read first	handlocal,storage	
+work/cutslate.py	5262	Interpret the ink density of the 1903 plate as a shallow V-shaped cut. Re-estimates shadows of a hypothetical light-moving raking view. Both the mineral composition and…	read first	storage	
+work/cuttingtable.py	13410	Build the portable 4K Blender VSE edit. Never call this from the .blend. Uses the stock Video Editing application template in background mode.	read first	vsebasics	
+work/cyanotype.py	5602		read first	blueprint	
+work/cypress.py	11980	Bank set and timber geometry for the second lighting setup. All sizes in metres.	read first	cine,scenes,weir	
+work/dampbank.py	1553	Which surfaces reflect the glint in the macro? Only the dry set is loaded for this sightline survey. The original geometry remains on disk.	read first	brook,brooklens,cine,rill,wetstone	
+work/datavault.py	2104	Measure project storage without following junctions or counting links twice.	read first	storage	
+work/dawnaudit.py	4538	Prove the signed hand film and its matching negatives survive before releasing the duplicate joined files and their split image buffers. Stays inside one job.	processes / file operations / dynamic code	handfinish,stitchfield,storage,sunkit,windroom	
+work/dawncheck.py	2451	Track the model tips in frame space and find discontinuities in trial exposure.	read first	storage	
+work/densitometer.py	2398	Measure 10-bit projection material before muxing.	processes / file operations / dynamic code	reels,tenbit	
+work/density.py	6627	Swept-light analysis over georeferenced marks from the Soho plate.	read first	astronomy,lens	
+work/deskstudy.py	1067		read first		
+work/directlook.py	2359	Visual second pass on final type, including glyphs against bright texture. The whole-frame subtitle light meter supplies only the candidate frames.	read first	cuebook,lowerthird,readlight	
+work/distantfields.py	3895	The higher ridges at the back of the shot use the 36 km Sentinel-2 plate. Do not pull a single saturated haze colour across the whole backdrop.	read first	lens,storage	
+work/dossier.py	9533	Dossier and verifiable file list for the screening copies. No private storage paths or development logs are written to the release.	processes / file operations / dynamic code	bankset,editions,junecheck,juneshowcase,pocketneg,rainboxseat,rainhousesign,rainparlorproof,rainrehouse,rainrelease,rainwire,shortseal	cinemaroom
+work/doubleplate.py	3995	Read two 1903 plates. A coarse mineral rendering, and the full historical linework for the magnifying camera. The reader always sees the original aspect ratio in the do…	read first	storage	
+work/downwind.py	4080	Final wetland insert. Use one facial surface and loose, wind-driven ends. No changes to the two walking cycles or to their world-space contact.	read first	drape,figures	
+work/drape.py	8050	Extra tailoring, weathering and facial silhouette for the portrait take. All secondary surfaces remain attached to the 127 samples of the motion rig.	read first	coupled,figures,storage	
+work/drift.py	1750	Sample the remote vessel's water plane, local coordinates in metres. Bending-free pitch and roll relative to the short waves; sample from the exact same JONSWAP realiza…	read first	inland	
+work/dropguard.py	362	Share the camera queue with the printer. Read-only tracer.	processes / file operations / dynamic code		guardroom
+work/droplens.py	2383	Project the spray into the moving lens at full native resolution. Keep world-space measurements, the changing optical centre and every trajectory even if temporarily hi…	read first	millhouse	
+work/dropmatch.py	3862	Inspect world-space prop positions in the file a user actually opens. Compare the original recurrence to the new trajectories. The line of sight and the vertical axis o…	read first	bankset,brook,weirproof,windroom	
+work/drops.py	4355	Linear capillary-gravity waves, radiance transport to a silty bottom. Coordinates z point up. A small drop hits near a rope. The reflecting-wall image is a tangent-plan…	read first	storage	
+work/drum.py	10358	A turn of the scanner. Inspired by Tomlinson 1967 and the physical IBM scanner conserved by Ingenium, 1986.0821. A cutaway view from inside the raised inspection hood.…	read first	cine	
+work/dualteaser.py	1667		read first	curtain,editions	
+work/dub.py	2053	Print any interval of the 48 kHz stem session. No time dilation or VO resync.	read first	charcoalsound,hullsound,hydrophone,microphone,soundedit,wharfsound	
+work/duskgrip.py	5816	Paired hands for the low-angle insert. Dimensions local to each metacarpal plane in mm. Both hands share a moving frame. Palms come to rest against one another and the…	read first	coupled,drape,figures	
+work/eaves.py	9183	Additional architecture for the shot over Yuanyang. The ground outlines and the survey frame are inherited. Raking light requires a projecting edge to the roof. Make th…	read first	villageyard	
+work/ecscope.py	774		read first		
+work/ecselect.py	1285		read first	storage	grab
+work/ecsplice.py	1967		read first	cut,stills,storage,titler	
+work/editions.py	4460		processes / file operations / dynamic code	storage	
+work/editlist.py	2044	Generate edit decision tables from the locked timeline in use by the film, the shot gazetteer and the captions. Trims are integer exposures, no rounded times.	read first	cuebook,provenance,register,traces	
+work/editlisten.py	1487	Read back exact 24-bit files from Blender; check every sample and time.	read first	storage	
+work/editmeasure.py	5911	Open a portable copy without saving. Render real 4K cuts, change caption language, and bounce the packed tracks through Blender/Audaspace.	read first	vsebasics	
+work/editprobe.py	2073		read first	storage	
+work/editvoice.py	4168		read first	narrate	
+work/efflorescence.py	12725	From an empty cockle shell to the edge of a storm. Airborne silt is a slowed physical reconstruction.	read first	cine,cypress,scenes,storage	
+work/engrave.py	11636	Remember a bend in the river. A granular bed and moving stick at the edge of an imaginary hearth. The projection is tied to the preceding aerial.	read first	cine,scenes,storage,weir	
+work/exhibit.py	3481	Read delivered bytes independently after a final mux.	processes / file operations / dynamic code	checkfilm,editions,interlude	
+work/expedition.py	18390	Final hero tailoring, contact and luggage. All motion in continuous world coordinates, never in projection space. Independent cameras share one take.	read first	coupled,drape,figures,storage	
+work/expose.py	903		read first	paralleltest	
+work/faintlight.py	1829	Inspect enlarged 10-bit shadow gradients directly in the luma planes. The 4x exposure and nonlinear lookup below are diagnostic only.	read first	cuebook,reels	
+work/fallbinder.py	7242	Signing, negative links, opt-in and two separate exposure checks. The entirely independent set photographs remain readable after this take is accepted. They are still t…	read first	cut,fallreview,reels	
+work/fallreview.py	8086	Projected comparisons for the wooden divider. Check the actual AgX positives, the delivery look, texture in the foreground, and the cut times.	processes / file operations / dynamic code	brook,brookfloat,brookunit,editions,hatch,storage,windroom	
+work/falls.py	1102	Motion inspection of the first bead in frame and of both camera cuts.	read first	storage	
+work/farshore.py	5032	B05. Light fades with the visible circle on BM92687, across a photographic match with the following view of Earth, starting at PC 2221. All linework remains in world sp…	read first	bitter,cine,rimdata	
+work/feet_in_water.py	6234	Render the same deforming figure through two physically offset cameras. The second camera lies as far below the reflecting plane as the lens is above it. Its y axis is…	read first	cine,storage	
+work/figures.py	16106	Two fictional walkers. Build closed cross sections on animated anatomical landmarks. The clothing is constructed over the moving figure in metres. The output is an inde…	read first	gaitlab	
+work/filmjoin.py	6665	Replacement reels in an existing 24 Hz screening copy. At every junction require a true independent decoding boundary, matching codec headers, and exact DTS/PTS grids.…	read first	cuebook,reels,ridgeprint,thirdlight	
+work/finalmix.py	4514	Rerecording stage. Work in overlap blocks and retain difference-free music and effects stem.	read first	cut,dub,master_sound	
+work/finalproject.py	1373	Launch only the exhibition encodes, preserving all previous releases. Every job finishes to an isolated scratch .partial file before verification.	read first	lastlight,reels,reprintchecks	
+work/findsets.py	434		read first	soundstage	
+work/firstsky.py	4951	Photographic time exposure over the Tularosa Basin. The date, pointing and exposure are choices of the film-makers. The Milky Way is unresolved modern background. Brigh…	read first	starfield,storage	
+work/flicker.py	3816	Estimate spatially coherent residual shimmer after motion. False positives expected and welcome on flares, flowing water, sun glints. Report statistics by scale; never…	read first	registration	
+work/flight.py	10288	Flight over 10 m MSI imagery and 30 m GLO-30. Use kilometres throughout.	read first	lens	
+work/flightstore.py	7349	Split filming from printing on a 16 GB laptop. Store the raw linear- integrated GL exposure, still in the ungraded film gate. Each pixel retains four binary16 channels,…	read first	altitude,cut,handcall,lens,rushes,storage	
+work/flowedge.py	1183	Independent continuity report for all 11 linear scene channels.	read first	flowscan	
+work/flowpath.py	2777	Look across the projected water joint. Compare optical continuity while ignoring the different grazing angle at the three slots. No grade modified.	processes / file operations / dynamic code	sheetcheck	
+work/flowroll.py	6133	Resume only missing plates or bands. Verified positive and SHA receipts take precedence over any staging file. No rewriting previous shots.	processes / file operations / dynamic code	bedhouse,brook,brookfloat,brookunit,flowscan,handcall,windroom	
+work/flowscan.py	8594	Read out adjacent areas of a single native sensor. A new take can be made under a lower commit limit by exposing strips with vertical overlaps at the same camera positi…	processes / file operations / dynamic code	brook,brookfloat,brookunit,rimcache,spillbox,windroom	
+work/flyingmist.py	7381	Advection and single scattering over the Andes. World in metres. Every ray is clipped at the first Cycles intersection, projected with the same physical camera.	read first	ecscope,lens,storage	
+work/foldpath.py	1802	Camera travelling around the book. Lengths in metres.	read first	lens	
+work/foley.py	7957	A field and foley track. All automation is written to 48 kHz, referenced to the camera edit. Mix levels refer to a loud section of a source (25 ms) after pitch and band…	read first	scorelib,storage	
+work/folioaudit.py	3418	Check the links under the 20 stills against the actual movie time-base. Compare the unlettered book photographs with the image part of the 24 fps print. Include the 3 a…	read first	anchorboard,brook,handcall,observatory	
+work/folios.py	653		read first		
+work/fordlab.py	10866	Three-angle material for the essay. Uses camera negatives, equations and glass from the film with fresh exposure for the two new lenses. We encode three vertically stac…	processes / file operations / dynamic code	editions,grade,stepmeter	
+work/foredeck.py	3945	The lookout and the hands at the ladder, rail, and cargo on the near boat. The rungs used as hand and foot targets have the same indices and pitch as latina.rig. All fo…	read first	lading,sailwork	
+work/formcheck.py	3173	Check scene stability in writing and relief macro shots. Estimate motion from short-lived anchors in and around the focused area and compare aligned gradients. Optical…	read first	storage	
+work/framewall.py	3371	Schedule a single local picture inspection between Blender takes.	processes / file operations / dynamic code	editions,handcall,storage	guardroom
+work/friction.py	2656	Create friction audio from the corner of the reed that draws the channel. The contact patch moves through a field of inclusions fixed to the tablet.	read first	foley,reedclay	
+work/furrowdocs.py	1726	Reference folder of a field guide to Yunnan's Hani irrigation landscape. Keep the papers as internal references, not publication assets.	read first		tramresearch
+work/gaitlab.py	8757	Walk cycle calibration. The Open Motion Project by ACCAD/The Ohio State University is licensed under CC BY 3.0, https://accad.osu.edu/research/motion-lab/mocap-system-a…	read first	storage	
+work/gallery.py	7561	Six-channel re-recording room. No extraction from the stereo master. Pair 1 is the screen. Pair 2 is a mono dialogue speaker and an effects bus. Pair 3 returns new refl…	read first	foley,master_sound,score,soundedit	
+work/gate.py	3133	Reduce gate weave on the 1903 tram journey. Use buildings high in the picture for registration. Preserve all original exposures, including 2:1 rhythm of the 16->24 fps…	read first	rushes	
+work/gatefilm.py	1326		read first	cloudbase,cut,grade,titler,workingcut	
+work/gatescreen.py	3996	Continuous graded camera rehearsals with the location, voice and edits either side of each new shot. Keep all research copies outside outputs.	processes / file operations / dynamic code	altitude,cameraproof,cut,grade,lens,printfilm,rushes,storage,titler	
+work/grade.py	17186	RGB video finish. All screen coordinates sent to the GL sampler in native orientation. Grade each negative before mixing the exposures. Retain local texture in highligh…	read first	cut,lens,rushes	
+work/gradientprint.py	1957		processes / file operations / dynamic code	arcdensity,grade,projection	
+work/graft.py	5547	Seamless wet surface. Weld each slot to the common forebay in 3D, not in the projected image. The vertex domain, tangent information, normals and BSDF continue across t…	read first	brook,cine	
+work/guidewords.py	36446	Reading companion to 循水而行. Reference keys resolve to direct, public sources.	read first	cuebook,register	
+work/gulls.py	3317	Gull flight, over the quays.	read first	alluvium,cine,passers	
+work/gypbase.py	2557	Interdune flats, alcoves and the older sediment below the modern dunes. Use local height above low parts of the dune, slope and surface reflectance as separate indicato…	read first	storage	
+work/gypsumflight.py	14900	The gypsum margin of the dried lake. The light on each slip face, hardpan roughness and drifting dry sand are synthetic. All terrain samples and the cinematography use…	read first	gypbase,lens	
+work/gypsumsurvey.py	2616	Map the footprints of National Map elevation tiles. North and east are preserved. Use a single epoch for the final surface.	read first	storage	playascan
+work/hairtie.py	3521	Detail, in-camera motion, and a gust in the scarf.	read first	cine,sailwork,selvage,voyager	
+work/halite.py	6772	Saltation and suspension – close-up of dry silt. All distances in mm, time in s. The objective is a macro photograph of the *process*. No inferred flux or event timing.	read first	storage	
+work/handbill.py	10383	Theatrical one sheet and score sleeve from the vertical cameras, 16-bit AgX.	read first	editions,storage	
+work/handbook.py	8141	Reading plates for the short. Preserve full NPS photographs byte-for-byte. The other reproductions are resized for the loupe; their catalogues are linked.	read first	guidewords,handcamera,handedit	
+work/handcall.py	1026	Notebook photography lookup and format checks. The process launcher is omitted.	read first	handedit	
+work/handcamera.py	8483	Negative and optical printing for 一只手的尺度. The blue lighting pass and the final pass are rendered by the same three-dimensional camera.	read first	atelier,grade,handedit,handset,printfilm	
+work/handcaps.py	2285	Cuts, dialogue events and a clean subtitle stream, in picture frames.	read first	handedit	
+work/handcheck.py	9318	Screen the decoded journal against the original reels, including at joins. Marks are suggestions for visual inspection. The 'pass' command is a separate decision after…	read first	handcamera,handcaps,handedit,handfinish,handprojection,handset	
+work/handdub.py	4957	Re-recording mix, dialogue / acoustic score / location and effects. 199 seconds, 9552000 sample instants at 48 kHz. Compact overlap blocks keep the mastering stage from…	read first	handcaps,handedit,master_sound	
+work/handedit.py	3134	Edit decision list for 一只手的尺度. The timebase is 24 exposures per second. All frames number from zero. clean=source take, model=match-cut reveal, desk=dedicated set photo…	read first	cut,storage	
+work/handfinish.py	8548	The final exhibition print of 一只手的尺度. Verify chapters & metadata and perform a complete image decode independently of the OCN creator before copying to C.	processes / file operations / dynamic code	editions,handbook,handedit,handprojection,master_sound,projection,recombine_test,register,soundproof	
+work/handfoley.py	12325	The movement of a pencil and the voice of the paper. Room impulses, leaflet textures and effects that follow the original camera clock. Each synchronized lift is cut fr…	read first	cut,handcaps,handedit,handtext,soundedit	
+work/handleaf.py	3017	Read a single column, then track the calligraphic 山 on a lifting leaf. The shot takes its projected position and tangent from the animated mesh. The same spine, key sha…	read first	cine,codices	
+work/handlocal.py	1585		read first		
+work/handlondon.py	4834	Document inserts. Positions on Snow's map use the source coordinates, so the camera can travel from one labelled item on the sheet to another.	read first	handroom	
+work/handmusic.py	16138	Score for 一只手的尺度 / for felt piano, harp, qin, chamber strings, winds and skin. F and F sharp are the two versions of the main feature's ascending answer. Pitch clock in…	read first	handedit,score	
+work/handprep.py	1415	Camera assets for our own reading room. No simulated antiquarian documents.	read first	storage	
+work/handprojection.py	4386	Camera check and individual 10-bit reels for the notebook. No proxy pictures.	processes / file operations / dynamic code	handcall,handcamera,handedit,printfilm	
+work/handrehearsal.py	2721	One complete sample sheet, negative audit and selected reel sections. The notebook has no stand-in mechanism in this inspection or final assembly.	read first	handcall,handcamera,handedit,handprojection	
+work/handroom.py	14008	The reading desk in 一只手的尺度. Measurements in metres. The photos are prints of real public-domain documents. Everything in front of the lens is continuously projected thr…	read first	cine,handleaf,handlondon,handtwin,stitchfield,storage	
+work/handset.py	10191	Cover, archival citations and dynamic in-shot guides for the notebook. Measurements, cutaways and captions are baked only into the viewing copy.	read first	handcaps,titler	
+work/handstudy.py	9616	The four-finger gauge, photographed after the new survey. The charcoal stroke and the shape of the timber must agree with the hand. All changes are local to this set an…	processes / file operations / dynamic code	brook,cine,cypress,storage,windroom	
+work/handtext.py	1489	Recorded voice & exposure cues for the film notebook.	read first	editvoice,narrate,storage	
+work/handtwin.py	3698	Return to Otero through a longer lens and under the eyeline of the child.	read first	cine,otero,stages	
+work/handwebqa.py	1301	Chrome UI test. A private timecode cue strip stands in for a negative still in camera.	processes / file operations / dynamic code	cuebook,handbook	
+work/harbour.py	9231	A view to the Great Harbour. Illustrative Alexandrian setting, third century BCE. Pharos, island and merchant shipping provide context, not a surveyed reconstruction. T…	read first	cine,scenes,weir	
+work/harbour1.py	7284	A view to the Great Harbour. Illustrative Alexandrian setting, third century BCE. Pharos, island and merchant shipping provide context, not a surveyed reconstruction. T…	read first	cine,scenes,weir	
+work/harbour3.py	7948	A view to the Great Harbour. Illustrative Alexandrian setting, third century BCE. Pharos, island and merchant shipping provide context, not a surveyed reconstruction. T…	read first	cine,scenes,weir	
+work/harbourfoam.py	2006	Low wake for an unpowered cargo sailer, approximate surface shading. At 1.58 m/s the deep-water transverse wavelength is 1.60 m. Bow and stern diverging trains have the…	read first	storage	
+work/harbourlabel.py	873	Overlay for the catalogue reading. The two rules share their colour with the animated lines travelling along a page in canopus.	read first	titler	
+work/hatch.py	11063	One video stream, exposed with three different sets of orifice widths. There are no optical dissolves, synthetic in-betweens or retimed frames. The audience can cut ins…	processes / file operations / dynamic code	bankset,brook,editions,grade	
+work/head_mix.py	5030	Direct narration, acoustic front row, balcony reflections and tracked effects. Use overlap windows for IIRs, the reverbs and detector. Output is the sum of individually…	read first	charcoalsound,hullsound,hydrophone,microphone,parterre,theatremix,wharfsound	
+work/headarea.py	1603	Upstream of a single 30 m cell at the buildings, selected explicitly. Read on the UTM-48N grid. Land-cover classification is approximate.	read first	littleriver	
+work/headcam.py	3945	The upper tributary. Film the spatial question at a scale where the viewer can distinguish the settlement as well as the rain-fed slopes.	read first	littleriver,tributary	
+work/headgate.py	1970	Compare successive versions of the fixed and moving water lenses. Same timing as the print and the same grading pipeline on both originals.	read first	brook,brookunit,cut,hatch,storage,windroom	
+work/headout.py	3511	Master the optional ordinary-headphone track for the captioned feature.	read first	head_mix	
+work/headwatergrid.py	5029	Select an upper catchment directly from the D8 flow tree. Fire a second pulse down the stem. The historical movie does not infer any irrigation rights from the catchmen…	read first	rivergeo,villageread	
+work/hearfile.py	1982	Check the actual samples emitted in a browser after choosing audio tracks.	read first	cuebook	
+work/hearth.py	8740	Track soft light scattering above rooftops and displaced water past moving skiffs. Render effects on the same 36mm gate and shutter interval as alluvium.	processes / file operations / dynamic code	storage	
+work/hedgerows.py	5080	The narrow margin between the house platforms and cultivated land. Ground transitions are inferred from building proximity. The footpaths, fruit trees and individual st…	read first	villageyard	
+work/highflight.py	2662	1972. Candidate cut. Use the same exposure order and no generated frames. Recover the cable plate from the independent, shorter film for a second test.	read first	cut,reversal,workingcut	
+work/hullsound.py	6287	Small wave fronts move along the hull as seen by the camera. Wet taps, rising beds of foam and a short metal resonance. The event times come from the fluid geometry. Fr…	read first	capillary,finalmix,foley	
+work/hyaline.py	11297	Water-column transport for the free-swimming fish in the Small Aral shot. All z, time, attenuation and geometric optics use world metres and seconds. A refracted ray bu…	read first	lens	
+work/hydrophone.py	4151	A two-second plunge below the Small Aral shoreline and a surface break. Resonance of entrained air is based on the undamped Minnaert frequency. Roche et al., Ambient Bu…	read first	finalmix,foley	
+work/idlecut.py	1229	Develop another scene at low memory while the heavier camera waits. Accept this only when no other renderer has the camera room. Do not queue.	processes / file operations / dynamic code	handcall,storage	guardroom
+work/incision.py	9550	Wet clay and a split reed. Extreme macro, virtual millimetres.	read first	cine,reedclay,rill	
+work/indicatrix.py	6879	Second pass on the projection cut. Two local Tissot diagrams. The upper disk is carried up the central meridian at the same ground scale on the sphere. On the unfolding…	read first	projector	
+work/inkguard.py	356	Thread the large full-reference CAMBI pass through our screening lock.	read first		guardroom,projectionguard
+work/inland.py	1601	Fetch-limited waves and the rigid attitude of an anchored fishing boat.	read first		
+work/inlet.py	6152	Shallow-water inundation over the photographic relief. Staggered local inertia update, limited face discharges, illustrative open lake boundary, spatially modulated cap…	read first	storage	
+work/inspectmedia.py	1994		read first		
+work/inspectrig.py	1122		read first	setinventory	
+work/interlude.py	1742	One-minute overture. The film timeline remains independent of these edits.	read first	cut	
+work/intermission.py	9663	Distribute camera tests and optical prints between the high memory cameras.	processes / file operations / dynamic code		
+work/islands.py	12254	Rebbelib, a three-dimensional reading of the Library of Congress 2010586182. Points were traced from the 10966 x 10176 reference at 807 x 750. Layer order, tying and pr…	read first	cine,codices,scenes	
+work/juneaccent.py	2607	Separate piano focus mics. Keep the bridge and room resonances. Ride the attacks on the direct channel before they overlap. The pitch of each note stays on the plotted…	read first	juneinstruments	
+work/junealbum.py	2402	Bind a recorded, offline keyboard to the readings and time base of the film.	read first	junecues,junecut,junerecord	
+work/juneatelier.py	9721	Build script-free versions of the three animated graph sets. The fractional times in scene 3 are preserved in the sound file. The UI markers are a navigation aid, round…	processes / file operations / dynamic code	cine,juneatelierpack,junebox,junedesk,juneframe,junesheet,rainmuseum	
+work/juneatelierpack.py	11661	Self-contained scene archive and independent mix and render checks.	read first	juneatelier,museum	
+work/juneatmos.py	4735	Call sheet for low-memory shots. Each exposure uses complete contiguous time samples. Select only from measured configurations. Large and small transfers agree in their…	processes / file operations / dynamic code	junequeue,rainjunedrift	
+work/juneaureole.py	4037	Listening to the drawing. An extended 88-degree screen for the piano. Aim at the enamel pin, not its statement in the narration. At the window recall the earlier positi…	read first	junealbum,junecheck,junelimits	
+work/junebank.py	3134	The break in the clouds after a long morning. The penumbra on the white surface comes from the sky, fence and trees around the lawn. First exposure tests looked too clo…	read first	juneborder,juneflags	
+work/juneborder.py	2589	Full gate, full sampling, overscanned overlapping strips. Keep the lens plane fixed. A shot's subframes, absolute path origins and seeds belong to the full negative. Sa…	read first	juneframe	
+work/junebottle.py	2870	Pair of tabletop teaching models. The masses are read from two plates. Both models have the same scale, colour and H–O–H angle. These are contemporary illustrative obje…	read first	junehome,juneprops,junevessel	
+work/junebox.py	3462	Portable three-camera score of three graph shots in Saturday Rain.	read first	junealbum,junecut,junerecord,junerelease	
+work/junecell.py	711	Render a memory calibration plate through the original cameras. Tiling is a performance option only. Keep all optical and path settings.	read first	juneframe	
+work/junecellmatch.py	1385	Compare a proof to a matched exposure from the large-window camera.	read first	juneplan	
+work/junecheck.py	10787	Project the actual export. Check supported hardware, independent software, random access, the colour of each visible graph pin, all 42 codes each time they appear in th…	read first	junealbum,junedevelop,junereadback,junerelease	
+work/juneclear.py	3466	Assemble the unchanged 3D set, separately retain raw colour, normal and albedo. The OIDN stage runs outside Blender to save memory.	read first	juneborder,juneorchard,juneskygap	junedance
+work/junecompare.py	2314	Read back evidence-bearing geometry at the actual lens and focus. Leave rendered media untouched. Compare the red-channel cap numerals, spatial order of the time series…	read first	junecut,rainmeniscus	
+work/junecopy.py	8293	Optical titles. The origin of the reference gate is at upper left. Text and point strokes are rasterized at twice projection resolution. Keep map height and projection…	read first	junecut,juneflight,raintype	
+work/junecrown.py	3063	A brief optical insert at the lip of the funnel. The thin lamella and its fingers are an illustrative capillary model, not a CFD experiment.	read first	juneframe,junelawn,junephysics	
+work/junecues.py	2806	Dialogue edits and separate subtitle timing for the two audiences.	read first	editvoice,junecut,junevoice	
+work/junecut.py	3327	The Saturday Rain. Frame 0 is the first frame. All outs exclusive.	read first	rainhome	
+work/junedaily.py	3044	Budget an edit session from sealed negatives and only truly live shots. Ignore any uncommitted batch that was halted by the memory guard.	read first	junetimes,rainhome	
+work/junedesk.py	6434	A relief graph filmed by a real perspective camera above a paper grid. The thread is physically discontinuous across midnight. The Sunday excerpt uses exactly the same…	read first	junedeskdata,junefocus,juneprops,junesheet	
+work/junedeskdata.py	15		read first		
+work/junedevelop.py	6720	One optical generation, one conversion. Temporary scratch PNGs are 16-bit RGB. Negative in 10-bit 4:4:4 planar RGB FFV1, lossless, with frame hashes before and after de…	processes / file operations / dynamic code	junecut,junedeskdata,rainjune	
+work/junedew.py	5321	A blade catches a water bead. The blade and sessile beads share one flexure, with a quick elastic return after the end drop leaves. The capillary bridge is an artistic…	read first	juneframe,junelawn,junephysics	
+work/juneecho.py	4283	Foley bearings for a drop detaching, three water strikes and four mergers on glass. Use the optics of the image, not the scale of the lawn. A single timing table reache…	read first	juneaureole,junecheck,junepane,junephysics	
+work/juneequal.py	705	All camera tiles occupy equal memory independent of position. Preserve original projection and optical guard areas, Y full frame. No change to the importance map, shade…	read first	juneclear	
+work/junefan.py	5810	Photographic insert: water striking an already wet funnel lip. A reduced-order, art-directed lamella and six rim instabilities. Solve the sheet thickness from its water…	read first	junecut,junephysics	
+work/junefirstdrops.py	3180	Listen to the first four shots without voice or score. The same spatial field with dialogue protection removed. No picture transcoding.	read first	junemix,junephones,junerelease,juneunite,rainscreening,rainwire	
+work/juneflags.py	3199	June garden. A patch of brighter cool sky reflected by the garden fence. Optical retakes with the same choreography, seeds, angle and motion. No change to the archived…	read first	juneborder,juneframe,junelawn	
+work/juneflight.py	2364	Same geocentric rig for Denmark and the GNIP places. Full 16:9 sensor. All times are UTC. Positions are representative city centres. Rainfall is ERA5 precipitation in t…	read first	junecut,rainview	juneplaces
+work/junefocus.py	1554	One camera rail for the actual paper models and the preflight.	read first	junesheet	
+work/juneframe.py	3905	The June unit. Small spherical lenses, 24 exposures per second. The rebuild portrays a method, with no likeness of the researcher.	read first	rainbench	
+work/junefront.frag	8743	Fragment shader			
+work/junegrade.py	7044	Colour timing for the story of a Saturday rainstorm. The photochemical profile is shared with the companion picture. A second optical gate provides very light grain and…	read first	junecopy,junelight,raindye	
+work/junehammers.py	2103	Read back the individual onset levels in the two channels of the earphone master. These ratios describe simultaneous sources. They do not assert that every listener wil…	read first	junecut	
+work/junehedge.py	3463	Low-memory exposures with the same lens. All cuts are measured and compared against full-gate witnesses before the release pass.	processes / file operations / dynamic code	junequeue,rainjunehedge	
+work/junehome.py	2769	Kitchen and laboratory lighting continuity, 1952. The 'time' view uses the film's own interval sketch derived from the GMT marks.	read first	juneframe,juneprops,junevessel	
+work/juneinstruments.py	6156	Score in the garden. Each instrumental entrance has its own dry feed. The strings stay in the room. The prepared piano lives in the plane of the pins. At the credits th…	read first	junelistener,junescore,junewire	
+work/junelawn.py	12454	The collection device. Dimensions are staging choices in millimetres. See W. Dansgaard, Frozen Annals, 2005, fig 1.2 for the pairing of a dark glass beer bottle and a l…	read first	junedew,juneframe,junerain,juneshower,junetwin,junewind	
+work/junelight.py	8592	One 16:9 optical path for real drops, CG, high-res relief and sky. Everything entering the colour pass is display-referred RGB after AgX or the input show transform. A…	read first	junecut,junepane,junepassage,juneplan,juneworld,rainlens,rainrig	
+work/junelimits.py	1762		read first	junecompare,junefocus	
+work/junelistener.py	10751	Airmass, room, desk and garden for three audiences at the same cut. Spatialize dry sounds before applying their four room returns. Use horizontal angles in the SOFA cou…	read first	capsule,foley,junecheck,junedevelop,juneecho,juneroom,parterre,rainfoley,rainspatial,scorelib	
+work/junemix.py	7270	Dialogue and music/effects mixes for Saturday Rain. Identical sample clock for each track. Apply automation before summing and ducking. In the alternate mix the notes a…	read first	editvoice,junecues,junecut,master_sound,rainprint	
+work/juneorchard.py	3808	Photographic cards for the two water beads. Cut a shape out of the reflecting sky with twigs on two physical planes outside the field of view. The curved drops re-image…	read first	juneborder,juneskygap	
+work/juneoverlap.py	2435	The reference is the 10-bit working negative. No new spatial alignment, image smoothing or temporal blend. Compare glass, subject edges and seams.	read first	juneplan	
+work/junepane.frag	4910	Fragment shader			
+work/junepane.py	9021	The credits seen from behind a window. Dimensions in millimetres. Moving spherical caps, pinned satellites and a film left along the track. Adhesion, merger timing and…	read first	junecut,rainrig	
+work/junepassage.py	3852	One more look at Yuanyang, using a second flight line. The field moves in depth. Pan, roll and translation are independent. Motion occurs inside the two-view geometry s…	read first	junecut,rainpan	
+work/junephones.py	6645	The third Mandarin track. Head-locked dialogue with a very short front image and diffuse returns. Instruments, air and droplets move. Uncompressed rehearsal with object…	read first	juneaccent,juneaureole,juneecho,juneinstruments,junelistener,junemix,master_sound,rainwire	
+work/junephrase.py	6125	An unbroken performance, Monday to Sunday. 708 identical image packets from four full reels. Give listeners a choice between the mandarin print, no voice at all, or the…	read first	junerelease,rainwire	
+work/junephysics.py	7258	Rain dynamical studies for the garden sets. Millimetre, second. These are filmed representations, not a weather station measurement. The small drops in a distant curtai…	read first		
+work/juneplan.py	4287	Batch queue for the last unit of the film. Keep the camera, optical negative and prints verifiable offline.	processes / file operations / dynamic code	handcall,junedevelop,rainhome	
+work/juneprint.py	649	Danish laboratory prop tags for two teaching models.	read first	junewrite	
+work/juneprojection.py	13943	1920 x 1080 print. Separate sealed shots with one colour conversion and no lossy generation at joins. Never draw from the lighting previews. The RGB negatives are retai…	processes / file operations / dynamic code	junecut,junedevelop,junegrade,juneworld,rainlens,rainmag,rainstereo,raintype	
+work/juneprops.py	7588	Still-life work for the Sunday kitchen. Millimetres. Everything here is an invented, unbranded studio prop. The memoir supplies a method and a very short list of object…	read first	juneframe	
+work/junequeue.py	2189	A finite call sheet for a single photographic unit. Only the intervals that have neither a negative nor a signed receipt go through the shutter. Leave the compositor an…	read first	juneplan	
+work/junerain.py	6247	Optics, shower and rain settling in a dark beer bottle.	read first	juneframe,junelawn,junephysics,juneshower,junetwin	
+work/junereadback.py	6027	Read the graph and bottle on the projection raster using the camera position exported with the original scene. No searching for the nearest desired feature. The centre…	read first	junecompare,junelimits,junesheet	
+work/junerecord.py	5450	Source credit booklet and embedded attribution for the archival short.	read first	junecut	
+work/junerelease.py	16132	Program sound and exhibition master for Saturday Rain. Normal recital, no speech and bilingual selectable captions. Local timestamps on all streams are verified separat…	read first	junecues,juneprojection,junerecord,rainscreening,rainwire	
+work/juneroom.py	16912	Stereo effects for Saturday Rain. Plate sound is a reconstruction. Pan follows screen action, close droplets and dial clicks are synthesized. The pulse of the Foley tra…	read first	foley,junecut,junepane,junephysics,rainfoley,scorelib	
+work/junescore.py	13388	Music, 24 frames to the second. The 15 notes are played by one piano. The other instruments have their own freely composed counterpoint. The ensemble falls quiet as the…	read first	junecut,junewire,scorelib	
+work/junesheet.py	5551	Paper coordinate systems. X, Y in mm at the paper surface. There are fifteen indexed positions, not fifteen clock readings. The date groups are separated by open space.…	read first	junecut,junewrite	
+work/juneshelter.py	3467	Low-memory exposures with the same lens. All cuts are measured and compared against full-gate witnesses before the release pass.	processes / file operations / dynamic code	junequeue,rainjuneshelter	
+work/juneshelteredrain.py	3180	Listen to the first four shots without voice or score. The same spatial field with dialogue protection removed. No picture transcoding.	read first	junemix,junephones,junerelease,juneunite,rainscreening,rainwire	
+work/juneshowcase.py	6078	Studio proof conditions. Verify both sets of 24-bit stems by re-recording them in Blender. Fit the camera evidence from each real frame in the shots.	read first	junebox,junecheck,junereadback	
+work/juneshower.py	1379	Macro shot of the six separated threads on a light rim.	read first	junefan,juneframe,junelawn	
+work/junesky.py	4305	Two short integrations for the texture at each visible cloud point. The large-scale outlines and rain remain fixed by hourly reanalyses. In each three-hour block, trace…	read first	junecut,juneflight	junestorm
+work/juneskygap.py	1745	Reflections across the curved bottle and the droplets on its shoulder. Do not change the glass, caustic clamps, particle dynamics or exposure. Compare the width of a br…	read first	juneborder,junewalled	
+work/junestereokeys.py	3996	Ride the felt piano specifically against the Mandarin track. Thirty-odd ambient layers remain unchanged in the independent M&E file.	read first	juneaccent,junecut,junemix,juneprojection,junescore,scorelib	
+work/junetimes.py	3253	Progress of the garden scenes. Predict from shutter and load times, not number of files in a temporary folder. Does not touch the shots.	read first	handcall,junecut	
+work/junetrioprint.py	1597	Join the headphone pass without decoding the approved stereo or M&E.	read first	junephones,junerelease,rainwire	
+work/junetwin.py	8696	A practical optical metaphor for integration in time. Two sessile drops photographed on the curved outside of a glass bottle. Each is a family of circular-arc cross sec…	read first	junecut,junephysics	
+work/juneunite.py	4124	A full print may only use one h.264 setup (inc. the PPS). Check parameter sets, 10-bit originals and every frame *after* concatenation. Include both sides of each cut.…	read first	juneprojection,junerelease	
+work/junevessel.py	11746	Unbranded Delft-blue rim, glazed jug, lidded pot, sealing wire, reused bottles and a laboratory rack. June 1952 design fiction, inspired by the objects listed in Frozen…	read first	junelawn,juneprops	
+work/junevisor.py	1794	The 94 mm insert, photographed from under a small, fixed rain cover. Trace every ballistic path back to the same 28 x 24 cm plane over the whole track. Recycled drops o…	read first	juneequal,junephysics,junerain	
+work/junevoice.py	1749	Original Mandarin voice for the Danish weather sequence.	read first	editvoice,narrate,rainhome	
+work/junewake.frag	9487	Fragment shader			
+work/junewalled.py	3609	Glass through a gap in the trees. Prefer brown transmission to over-saturated primary red. Pass the sky through actual twigs and leaves, letting the curved bottle re-im…	read first	junebank,juneborder	
+work/junewatch.py	4618	Editorial rather than colour or compression checks. Inspect 24 Hz motion across adjacent frames. Look for cuts where there should be none. Compare camera-batch seams wi…	read first	junedevelop,juneprojection	
+work/juneweatherclock.py	1756		read first	junedaily	
+work/junewind.py	2573	June on a lawn. Grasses, moving water and an old fence.	read first	juneframe,junelawn	
+work/junewindow.py	3415	Low-memory exposures with the same lens. All cuts are measured and compared against full-gate witnesses before the release pass.	processes / file operations / dynamic code	junequeue,rainjunejoin	
+work/junewire.py	4438	The 15 paper pins are an instrument. Height in the score is derived only from the drawn step heights. Clock time within the three days and millilitres are intentionally…	read first	junecut,scorelib	
+work/junewitness.py	5898	Lighting retakes. Measure the optical overscan before transfer. A design check tied to the first staged camera is only useful for the final cut if its sensor, focus and…	read first	junecheck,juneecho,juneplan,juneprojection,rainjunedrift,rainjunehedge,rainjunejoin,rainjuneshelter,rainjunevisor,rainjunewick	
+work/juneworld.py	4725	Two photographic maps. Front and network use independent keys, dates and legends. No country outline is inferred from today's data. Cubatures are stage choices. Source…	read first	juneflight,junesky,rainrig	juneplate,junestorm
+work/junewrite.py	5390	Paper props for a Danish kitchen and a laboratory bench. A facsimile of the scientist's handwriting is neither used nor implied. For times, only sketch a scale (no supp…	read first	junecut	juneface
+work/juneyards.py	1457	Two alternate setups in the same measured Yuanyang collection room. The 1.78 camera preserves seven columns and two subtitle lines. These are new 3D exposures. The lens…	read first	juneframe,rainroom	
+work/keeperplate.py	5079	Merge an earth path with a worker and a travelling reflection, twice filmed.	read first	surveycam	
+work/keratin.py	7091	Animated fingertip surface anchored to the geometry of the cast. No raster graphic is composited onto a moving hand. Each seam, variation in roughness and line of dirt…	read first	brook,cuticle	
+work/keyrelease.py	4702	Production stills for the one-sheet, booklet front and original music. The artwork and sound from the previous release remain available independently.	processes / file operations / dynamic code	editions,handbill,record,republish,shoreprint,thirdlight	
+work/knotted.py	5841	Tied monofilament. Fix the ends of a web and drape the rest against the continuous surface of the bream. All distances here are normalized by standard length. Each edge…	read first	abramis,storage	
+work/labcheck.py	1259	Reference transfer through the archival intermediate, tested against a floating-point wedge.	read first	printfilm	
+work/lading.py	7239	Cargo at a Sicilian quay. Thrown globular vessels follow the proportions of a twelfth-century Palermitan jar. Rope bound bales refer to Cambridge Genizah T-S 20.122, an…	read first	alluvium,cine	
+work/lagoon.py	9916	Low shoreline of Pharos and the Great Harbour. A cinematic hypothesis. The freestanding tower is informed by the section types and evidence reviewed by CEAlex. Nothing…	read first	cine,harbour,scenes,weir	
+work/lakeaudit.py	8204	Open the exported set in a fresh Blender process, without running embedded scripts. Verify packing, relative references and the real dependency graph at all exposed fra…	read first	lakehouse,storage	
+work/lakehouse.py	15685	A self-contained three-camera portrait of one walk. All motion is stored in the .blend with interpolated absolute shape keys, including extra poses for the motion-blur…	processes / file operations / dynamic code	cine,storage,westcamera	
+work/lakepremiere.py	4048	Local lake excerpt for camera and listening tests before whole-book integration.	read first	editions,fordlab,mudpaper,storage	
+work/lakestills.py	4459	Open a packed set with no dependencies or use the identical production cache and branch function. The latter evaluates the source poses on demand. Both paths use the sa…	processes / file operations / dynamic code	lakehouse	
+work/lastlight.py	2317	Retain the first exhibition cut and compare the revised 16-bit plates with that cut, prior to any change to the viewer's files.	processes / file operations / dynamic code	reels,storage	
+work/latequeue.py	415		processes / file operations / dynamic code	storage	
+work/latina.py	8968	Round ships and rigging. Dramatic visual hypothesis after the 12th-century Genoese manuscript drawing redrawn by John Pryor, not a scale reconstruction.	read first	alluvium,camber,cine,foredeck,pennon,quay,sailwork,shoremen,tension	
+work/lee.py	1946	Preview the two interpretations of the 1958/1966 pictures without blocking other renders.	read first	cine,mooring,sailingwake	
+work/leeward.py	5671	Wave plate for the Marshall Islands. Genz et al., Oceanography 22(2), 234–245, 2009, especially fig. 8. The outer reef in the Sentinel scene fixes the geometry. A smoot…	read first	lens,storage	
+work/lens.py	3109	Projection functions in kilometres. Z up, Y north, east to the right.	read first		
+work/letterpress.py	3831	An independent typesetting of a passage in the summer 1821 Berlin lecture directory. Transcription from BSB 10680395 fol. 4. BSB image not incorporated in the film.	read first		
+work/levant.py	1597	Construct the camera insert for E Mediterranean in WGS84 plate carrée.	read first	storage	
+work/linen.py	2379		read first	cine,scenes	
+work/linendrape.py	4708	A worn shoulder belt conforming to the traveller's mantle. Offset centre, surface normal and arc-length stitches in metres.	read first	cine,voyager	
+work/listen.py	492		read first	scorelib	
+work/listencues.py	5153	Chinese sound cues. Mark the audible performance; align to whole picture frames.	read first	cut,observatory	
+work/lithobook.py	1803	Pack the untraced archival field and the lighting model separately. Coordinates use the reference camera gate before any virtual illumination.	read first	rimdata,storage	
+work/littleriver.py	3790	Local detail on the upper tributary in the D8 model. This does not model cadastral boundaries, buildings as dams, or the irrigation ditches. A footprint passing the blu…	read first	villageread	
+work/littoral.py	5627	Following an easterly train around Mejit. Satellite photography, displaced-water highlights and selected phase lines.	read first	lens,storage	
+work/lookback.py	512		read first	onesheet	
+work/lowerthird.py	4124	Variable-rate lossless 10-bit caption plate. Composite in the native 4:4:4 signal before final chroma downsampling. Identical colours to the main title pass. A cue chan…	read first	cuebook,titler	
+work/luff.c	3882	Numerical source			
+work/mainchannel.py	6381	An unmarked contemporary cargo vessel to convey scale. World units metres. A course through one of the deeper coloured reaches was chosen for the picture, not to repres…	read first	lens	
+work/master_sound.py	3570	Score, effects and voice print master. All synchronization is on the 48 kHz clock.	processes / file operations / dynamic code	scorelib	
+work/matchfilm.py	2976	Release screening. Match decoded frame thumbnails in Y'CbCr to each individual shot master at the same clock time. Compare against neighbouring frames to locate possibl…	read first	checkfilm,contactprint,cuebook,voltage	
+work/matchmove.py	1144	Camera solve for a type layer composited in final print. Positions measured on the source plate, attached to the surface of the billowing sheet.	read first	storage	
+work/matrixprobe.py	1235		read first	vsecolors	
+work/microll.py	3729	Audition room for headphone rendering. Expose source performances and returns before any pan law or interaural delay is introduced. Clock in samples. The stereo and ful…	read first	gallery	
+work/microphone.py	6321	Ballistic sound design: derive an impact list from the animated silt bed, voice the grains in contact with sand and the ones striking a valve differently. Distances are…	read first	dub,foley,halite	
+work/millaudit.py	5751	Reopen live scenes, inspect the sound delivered by Blender, and match each chosen camera to a separate take before issuing the new set.	processes / file operations / dynamic code	bankset,brook,brookfloat	
+work/millguard.py	419	Put set delivery on the same single-camera lock as exposure. The existing camera scripts may continue unchanged.	processes / file operations / dynamic code		guardroom
+work/millhouse.py	24671	Multi-camera replacement set for the last chapter. The fall and the approach are the same piece of moving geometry. The dry timber is separate. Use only the unmodified…	processes / file operations / dynamic code	bankset,brook,brookfloat,brooklens,cine,handstudy,spillbox	
+work/mineral.py	2720	Small mineral grains on a compacted evaporite crust.	read first	cine	
+work/modelroll.py	1673	Expose continuous untextured cyanotypes through the animated cameras. The original photographic lighting & textures remain intact on disk.	read first	atelier,cyanotype	
+work/montane.py	2819	Select an approach through the upper montane forest of El Carchi.	read first	lens,upland	
+work/moor.py	3461	Re-photograph a boat on the Aral. Coordinates from the 4272x2848 Arian Zwegers April 2008 photograph scaled 1:4. The rest is reconstructed. A Canon EOS 450D sensor 22.2…	read first		
+work/mooring.py	18496	Low skiff with the fishing fleet, before the Aral shoreline receded. Only the wreck is a photograph. Original interpretive scene informed by Arian Zwegers, Muynak, 29 A…	read first	bowrain,catchdeck,cine,inland,moor,quay,sailingwake	
+work/moorwake.py	650	Water-plane cache for the interaction of breaking ripples and the hull.	read first	moor	
+work/motionreview.py	1804	Uncorrected, stripped motion checks, timed against the final movie master.	read first	rushes	
+work/mountainriver.py	16244	A modern reconstruction, seen through the physical lens of the film. Camera, shadow rays and moving water live in a single UTM frame in metres. The date of the source d…	read first	basaltclay,basinlayers,cutbanks,distantfields,lens,mainchannel,pondshine,risetile,terracevillage,windforest	
+work/mountainside.py	7250	Terrain photography. Fuse the available land observations in metre coordinates. No RGB sample is a claim about an individual plant or field. Prepare contiguous strips s…	read first	basinlayers	
+work/mudpaper.py	1325	Embed the original NPS public-domain JPEG with a checked graphic scale. The 22 cm tick centres are 91 pixels apart. This does not create numeric surface elevations from…	read first	storage	
+work/museum.py	9690	Publish a script-free, self-contained film school in a single .blend. To reproduce, first run soundstage on each of the six set names.	read first	soundstage	
+work/narrate.py	1207	Dialogue metadata only. Audio service access is omitted.	read first		
+work/needleproof.py	761	Test the new navigation legend against moving highlights at full resolution. Does not modify the running print's title list or any release file on disk.	read first	stills,titler	
+work/negatives.py	1619		read first	pregeo	
+work/netshelf.py	6123		read first	abramis,creel	
+work/nightfield.py	2908	Use Blender itself to unpack all Radiance samples for verification. A binary16 cache may save GPU memory if, and only if, all samples roundtrip exactly. The scale facto…	processes / file operations / dynamic code	storage	
+work/nightlook.py	1514		read first	faintlight,lastlight	
+work/nightroads.py	2274	Illuminated streets over the Sentinel tile, radiance not measured. Street geometry (c) OpenStreetMap contributors, https://www.openstreetmap.org/copyright. The OpenStre…	read first	confluence,cqcity	
+work/northatlantic.py	4785	Reproject NASA Blue Marble for the interactive North Atlantic crossings. The two present-day points A and B are illustrative. The archived ink chart stays on its own pa…	read first	storage	
+work/northbook.py	2126	North sky above a fixed observation latitude. Same XHIP and long-term precession as the sky in the film. Use rigid space motion to a second epoch. Photographic display…	read first	wandering	
+work/northlight.py	5316	Separate camera generation from long GOP compression with an intra-only lossless 4:4:4 10-bit intermediate. All color transforms still happen in the original film print…	processes / file operations / dynamic code	cut,flightstore,printfilm,reels,ridgeprint,voltage	
+work/noshadow.py	2722	Back-project the sunlit instrument plane into the 96 noon negatives. The true point is the geometric tip. Finite solar disk and radius give it a penumbra. The 78 mm cir…	read first	storage	
+work/oarport.py	7720	An inference about merchant traffic, not a reconstruction of a particular port. One adjacent vessel uses principal dimensions from KYRENIA II (Cariolou 1997).	read first	cine,harbour,lagoon,scenes	
+work/observatory.py	15724	Compile the offline viewing room. Only documents in the endnotes leave the local folder. No data is sent off-device when playing a film or subtitle.	read first	alexatlas,anchorboard,arcgraph,atelier,bookglobe,bookwake,bookwaters,chronicle,cuebook,fordlab,guidewords,handbill,handbook,hatch,listencues,lithobook,mudpaper,northatlantic,northbook,noshadow,provenance,rainbranch,register,sandglass,squarebook,traces	
+work/octave.py	8385	A small double-reflection surveying instrument. Geometry built from contemporary museum descriptions. Scale -2 to 145 reads in half degrees at 2x physical angle. No cla…	read first	cine,codices,soho	
+work/olive.py	4738	A breeze across an Alexandrian court.	read first	cine	
+work/olive3.py	4332	A breeze across an Alexandrian court.	read first	cine	
+work/onboard.py	6094	Deck work built around the tool, arm IK, planted feet and two changing contact points.	read first	boardpose,cine,sailingwake,sailwork	
+work/onesheet.py	4568	Re-photograph the walk at Lake Otero in vertical format. Each camera is grounded in the master blocking, with real focal lengths & field shifts.	read first	cine,otero,storage	
+work/opticalbench.py	4175	Recover the photographed exposures of two NASA transfers in the archive. TV cadence of 3 complete exposures and 2 mixed-field frames. Deterministic field recombination…	read first	storage	
+work/opticcheck.py	1653	Composition proof for each guided shot. Use real HD/master frames; crop as in the gallery.	read first	cuebook,traces	
+work/options.py	518		read first	stills	
+work/orbitals.py	3134	Time-lapse plate from an uninterrupted exposure sequence at JSC.	read first	storage	grab
+work/orchard.py	11331	Measuring four fingers against an unfinished diversion beam. The geometric cast is based on Hand by Artec 3D, reflected to represent a right hand, reposed for contact a…	read first	cine,cores,cypress,scenes,weir	
+work/otero.py	11903	Evening on the wetland. Topography derived from the modern basin. Two fictional figures crossing over the receding lake bed.	read first	cine,gulls,reedbed,rill,storage	
+work/overture2.py	708	Print and test the new minute without touching a previously delivered copy.	processes / file operations / dynamic code	editions	
+work/overture3.py	9802	Re-photograph the 72 water frames of the overture, sharing the feature's actual negative. Keep both the 60 s commentary and 1304 video packets verbatim. The 64-frame ru…	processes / file operations / dynamic code	dualteaser,editions,exhibit,fallbinder,fallreview,filmjoin,reprise,rushes,storage,thirdlight,windroom	
+work/pacecheck.py	2866	Gait proof. A separate OpenGL profile view for seeing the full trajectory.	read first	lens,walkproof	
+work/palmgrid.py	6269	Elastic approximation in plan, height constraints at crossings. The strips are fixed relative to one another. Metric scale in this stage is inferred from the photo and…	read first	boatyard	
+work/palmmotion.py	1361	The negative and the sound of the palm-fibre brush share the same contact path.	read first		
+work/palmsound.py	2654	Stone and fibre on the same path as the macro photograph.	read first	foley,palmmotion	
+work/paper.py	6465	A reading table. Two maps from the same 1915 plate, composition matched. Extant documents are distinct from the light and objects constructed for them.	read first	cine,codices	
+work/parallax_check.py	644		read first	surveycam	
+work/parallels.py	956		read first	atlasbend,titler	
+work/paralleltest.py	1291		read first	astronomy,atlasbend,lens,parallels,printfilm,rushes	
+work/parlorcaptions.py	6192	Unabridged Chinese and English. Two switchable SDH tracks place the sound cue above the speech, so the eye never loses its line when a sound enters. Avoid single-frame…	read first	rainmatinee,rainparlor	
+work/parlorline.py	2033	Serialise full frame printing with existing camera workers. Each validated segment is a restart point.	read first	handcall,juneatmos,rainparlor	
+work/parterre.py	11341	Headphone negative. Scene placement before reverberation. Cart follows rail at screen while the horses pull ahead. Voices on the Sicilian quay move east of the listener…	read first	capsule,microll	
+work/passers.py	9506	Distant street movement for the out-of-focus London set. Figures are fictional, shaped and jointed in metres, fixed-length legs with a planted stance and a rolling free…	read first	cine	
+work/pelagic.py	6772	The surface carried by the traveling camera and foam tracer at both hulls.	read first	cine,sailing,scenes,storage	
+work/pennon.py	4885	Dynamic membrane cache for the near ship in the medieval anchorage. The illustration in UC Davis's Sites of Encounter, page 54, shows a square piece of fabric over one…	read first		
+work/pharos.py	4934	Rack focus from the harbour itself to the imagined exercise in the portico.	read first	alexandria,cine,lagoon,oarport,sundrift	
+work/physique.py	10147	Geometric study of digit adduction. Input Hand by Artec 3D. Only vertices, no photography, no colour information. The wrist is at y > 0. Source and licensing in handsca…	read first	handlocal	
+work/pierproof.py	1979	Camera-side CPU rehearsal of the loading sequence without the boats.	read first	anchorage,cine	
+work/pitchmap.py	2291		read first		
+work/plate.py	1962	The 1807 German Naturgemälde. Generate a mount for a relief print. Contours and heights below are art direction, not a geographic DEM.	read first		
+work/pocketcase.py	8288	Pocket print projection and release, independent of the other three large copies. Carry their sources and exact chapter marks, with one binaural Mandarin programme and…	read first	lowerthird,pocketears	
+work/pocketcut.py	1984	Take an excerpt on an existing IDR, allowing cadence and sound to resolve.	processes / file operations / dynamic code	filmjoin,scenereview	
+work/pocketcuts.py	9178	Retain the exact closed GOPs of the approved compact print except for the pans with many moving reeds and the fine blue current at the end. Reprint these from the origi…	read first	pocketprint	
+work/pocketears.py	4337	Author, screen and verify a compact printed copy for headphones. The AAC is encoded straight from the original uncompressed binaural mix.	read first	editions,pocketprint	
+work/pocketfarm.py	8800	Build a local relief of independently flooded parcels by elevation in metres. The 10 m ESA / Sentinel classification and neighbouring measured canopy constrain the cult…	read first	basinlayers	
+work/pocketgrey.py	3095		processes / file operations / dynamic code	pocketneg,reels	
+work/pockethigh.py	1207	Contrast and micro-texture diagnostic at native mobile projection size.	read first	pocketprint	
+work/pocketjoins.py	3207	Two independent checks after the mobile optical cuts. Reconstruct pre-normalization luma/chroma from each source and compare against the actual projected frames. Inspec…	read first	pocketcuts	
+work/pocketmobile.py	1420	Native file path and canvas playback check in an isolated browser, without access to a live profile or the network. The source stays in place.	processes / file operations / dynamic code	pocketneg	
+work/pocketneg.py	8081	Produce an offline listening print from the 4K uncompressed timeline. Source exposure only. The 4K titles and dialogue are combined at full size before the single antia…	processes / file operations / dynamic code	cinemagraph,cinemastock,cuebook,editions,reels	
+work/pocketprint.py	5406	Two-pass mobile screening proof. Keep the frame clock, motion, opening and final black from the large-format projection.	read first	editions,pocketneg	
+work/pocketproof.py	2915	Read every native-size picture and all 166 dialogue cues. The shadow and the edge of each character must survive the reduction. Also make A/B pairs and the typographic…	read first	lowerthird,pocketprint,readlight	
+work/polder.py	3567	Co-register the AHN2 DSM (Ellipsis Drive), PDOK current DSM, and the 2024 spring/summer orthophoto from beeldmateriaal.nl in EPSG:28992. Local coordinates are metres fr…	read first	storage	
+work/pondshine.py	6594	Glints, shadow and sky reflected in shallow water. The elevation of each plot stays fixed. Only the light on the surface is in motion.	read first		
+work/portprint.py	944		read first	grade,harbourlabel,stills,storage,titler	
+work/postroad.py	8449	Two places and a bottle. A thread over B. R. Davies' 1841 survey. Not a reconstruction of the cart's route or an identification of a house. The endpoints denote the vic…	read first	cine,storage	
+work/pregeo.py	2423		read first		
+work/pressboat.py	2245	Compare the final shot of the bream with a net, a short photo hold, or a mixture. Use the same timing, grade and final soundtrack.	processes / file operations / dynamic code	cut,printfilm,titler	
+work/printfilm.py	5918	24 fps film printer. pilot uses small proxies and the nearest pencil test where a negative is unfinished. master prints a 16-bit float 4K signal into 4:4:4 10-bit inter…	processes / file operations / dynamic code	grade,titler	
+work/printlab.py	2711	Compare an exhibition encode to its precompression reference at the same raster size. Deal with the burnt-in subtitle plate before comparing luma.	processes / file operations / dynamic code	projection,reels	
+work/projection.py	11342	Projection masters, captions, and player-facing chapters for 循水而行. Input video never has dialogue burned in. Songs, sound and chapters use the same integer timebase. St…	processes / file operations / dynamic code	cuebook,reels,register	
+work/projector.py	5874	Morph an orthographic sphere to normal Mercator. The two Tissot indicatrices are drawn with the exact local Jacobian. At the two selected latitudes the local area scale…	read first	astronomy	
+work/provenance.py	14476	Bibliographic notes, specific adaptations and author links for the reader.	read first	aerialrefs,register	
+work/quay.py	7825	Gear on the two anchored boats. One distant, entirely invented deckhand.	read first	cine,moor,mooring,passers	
+work/quill.py	6506	5pm, a student marking a lecture in the 1821 summer calendar. A dramatic reconstruction.	read first	cine	
+work/radiance.py	15254	Second camera, for the day-to-night horizon. Spherical rays in km. Ground scattering, direct reflection by water, 3D continuous cloud shells, ozone, single-scattered su…	read first	astronomy,storage	
+work/radiance1.py	10421	Second camera, for the day-to-night horizon. Spherical rays in km. Ground scattering, direct reflection by water, 3D continuous cloud shells, ozone, single-scattered su…	read first	astronomy,storage	
+work/rainalign.py	631		processes / file operations / dynamic code	rainsightline	
+work/rainalternates.py	688		read first	rainseven	
+work/rainaltitude.py	2697	Sensitivity essay for the companion guide. Same day, sample grid, four-dimensional interpolation and time step as the film. Stop at the last valid point, before a route…	read first	raincheck,raintrace	
+work/rainarch.py	2562	Surface intersection check on the evaluated production meshes. Applies the same linear path keys as Blender Motion Blur and tests the interior of each shutter interval,…	read first	raincanal,rainshaftsurvey,rainwrist	
+work/rainatlas.py	3753	An original shaded relief for the air-path experiment. Constant longitude scale at latitude 22.5°. Coordinates in the projected image map linearly to the geographic rec…	read first	rainorbit	
+work/rainatoms.py	5011	A molecular-scale insert, water only. OpenMM, rigid TIP3P, ambient liquid. Two specifically marked tracer molecules illustrate heavier isotopes. Geometry and molecular…	read first	rainhome	
+work/rainback.py	2027	Developed Cycles plates go through the same wide print as the exterior shots. Read each receipt before touching the texture.	read first	raindye,rainnegative,rainrig	
+work/rainbalance.py	3855	Six chosen months and the dry season in two colours. No water balance inference is made from the table. The columns share a zero; each number is either printed or expli…	read first	raincut,rainmargins,rainmeter,rainrackfilm,raintype	
+work/rainbank.py	8054	Wet stones, tendrils of moss and reed beds at the canal sides. Art department in mm. Shader coordinates on the surface in metres.	read first	raineddy	
+work/rainbase.py	1098	Low-frequency March earth colour for the outer rays of the orbit lens. Use exactly the same exposures C1+D1 as the full 15 arc-second data. Streaming read keeps the res…	read first	rainplate	
+work/rainbearing.py	7291	Locations and heights of the 215 source performances for the headphone mix. The blade, hoe and three falling streams track their models. The air tracers use their edit…	read first	raincanopy,rainlistener	
+work/rainbench.py	5190	Studio primitives for the 2016 collection reconstruction. World units m. Art department coordinates are millimetres, not the geographic survey frame.	read first	cine,raincut,rainhome	
+work/rainbenchtest.py	2988	Test projection light and denoise transference on an independent central slice, or on a full gate through two optical processes.	read first	rainopticalbench	
+work/rainbind.py	4772	Account for every physical shutter exposure before and after the final printer. Previously approved native frames and separately certified digital developments have ind…	read first	rainboard,rainchemistry,rainclearance,rainhome,rainregister,raintricot	
+work/rainblendaudit.py	17356	Script-free inspection copy of four scenes in the independent postscript. Use genuine camera objects and packed stereo mixes, preserve film frame indices in custom prop…	read first	museum,rainfill,rainhanging,rainmuseum,rainroom	
+work/rainboard.py	2232	Rough studio timing, no checking or changes to files. Work on each unit still requires the actual camera and transfer verification.	read first	raincut	
+work/rainbottle.py	7319	Mould, threads and handwritten labels. The shoulder is dimensioned from the integrated design volume of 100 cubic centimetres. No brand or manufacturer is imputed to th…	read first	rainbench,rainvessel	
+work/rainboxplay.py	4010	Rehearse 45,114,000 samples with the final uncompressed masters and an audio-only chapter carrier for the unexposed June film. No release receipt. Compare versions of t…	read first	junecut,junerelease,rainboxseat,rainhome	
+work/rainboxseat.py	9553	A 939.875 s headphone programme, usable both on its own and in the screening room. Author one AAC track directly from the three uncompressed masters. No resampling, no…	read first	dossier,junecut,juneprojection,junerelease,rainhome,rainscreening,rainwire	
+work/rainbranch.py	5340	Tables for a stand-alone field rehearsal. All buttons work offline. The sample is a separate exhibit so a saved copy remains usable.	processes / file operations / dynamic code	raincompanion	
+work/rainbrookfilm.py	4211	Private negatives and their data receipts. A frame is considered complete when its geometry/source manifest, 16-bit PNG header, size, file terminator and SHA-256 all ag…	processes / file operations / dynamic code	raincut	
+work/rainbrush.py	9649	Two tools entering the two close-ups. Articulated directly in the same millimetre coordinates as each obstruction. No actor is portrayed.	read first	rainbank	
+work/raincabinet.py	2799	The physical film sets from the postscript. Project is script-free. Only the independent, narration-free stereo score and atmospheres travel with the set. Curves are in…	read first	raincut	
+work/raincalm.py	1227	Observe only the machine's memory reserve before a finite job. Do not launch Blender during short spikes in free commit space.	read first	rainconvoy	
+work/raincamera.py	3316	Postscript photography. Compute the projected marks only after exposing each frame with a finite shutter and printing its optical colour.	read first	raindye,rainoptics,rainpan,rainseven,rainshutter,rainwinds	
+work/raincanal.py	8669	Camera and negative desk for the epilogue. The true 36 mm wide camera gate can be read out in windows under limited graphics memory. Motion for every exposure is evalua…	read first	rainbrookfilm,raingrass	
+work/raincanopy.py	7062	New location atmospheres from the raw multitrack. No resampling or filtering of the rejected source. Four layers are re-recorded from a different independent bird recor…	read first	foley,rainfoley,rainlistener,rainrapids	
+work/raincaps.py	4611	The same voice timing feeds the mix, the two subtitle tracks and the frame-by-frame clearance report. No retiming the performance.	read first	raincut,rainread	
+work/raincastle.py	4659	Studio camera with the approved frame-by-frame exposure function. Only EXR integrity reading is assigned to the standalone Python. All negative functions below are comp…	processes / file operations / dynamic code	rainfreeze,rainproofread	
+work/rainchance.py	9157	Independent pair CD, captured under dissimilar illumination. Reconstruct camera C to within an arbitrary common spatial scale. The two pictures have no shared physical…	read first	rainpose	
+work/rainchapters.py	3324	Read the timeline directly from the release files, and photograph the switchboard from inside each corresponding section. Never burn captions into stills or ask a brows…	read first	rainmatinee	
+work/rainchartroom.py	2147	Inspection contact sheet for the three simultaneously projected impact marks, off-screen arrows and local water geometry. No compositing to any programme element. Image…	read first	rainhome	
+work/raincheck.py	3696	Independent validation of the two projected air paths. The time step is not a measure of meteorological uncertainty. A second integrator is used to catch numerical and…	read first	rainhome	
+work/raincheckview.py	1872	Uninterrupted gallery showings with no stills or other media traffic.	processes / file operations / dynamic code	rainhousesign	
+work/rainchemistry.py	3740	Two independent paths on the same RAW and RGB. Verify the weighted and peak discrepancy before a converter is used. No retouching, channel bias adjustment, or look matc…	read first	raindensity,rainhome,rainopticalbench	
+work/raincirrus.py	1992	Editorial test of mist photography in six-fold accelerated time. Real observations of cloud motion. A visual analogue, never a claim to identify the distant range with…	read first	raincut,raindye,rainlive,rainranges,rainrig	
+work/rainclay.py	3837	Volumetric clod formed from the very same collapsed river bank in the shallow-water calculation. A superposed high-frequency skin and a torn edge replace the rectangula…	read first	raingully,rainhome	
+work/rainclearance.py	3882	Release checks for the channel insert. The camera, exposure, grade, lip of the channel and timing of the flow must be photometrically registered with the original shot.…	read first	rainbrookfilm,rainglint	
+work/raincleft.py	5765	Synthetic water-filled joint for a macro dolly inside weathered rock. Use local cubic-law conductivity only to illustrate uneven channeling. None of the geometry, hydra…	read first	rainhome	
+work/rainclimate.py	7315	View-scale separation of canopy, bare foot, tree stems, and light. Depth and solar interception can see the crowns. Ground slopes refer to the substrate. Low mist and c…	read first	cutbanks,lens,mountainriver,rainlodges,rainrig,risetile,terracevillage,windforest	
+work/rainclock.py	2063	Arrival log of this edition, clock based on actual frame receipts.	read first	rainbind,rainboard	
+work/rainclone.py	4729	Studio camera with the approved frame-by-frame exposure function. Only EXR integrity reading is assigned to the standalone Python. All negative functions below are comp…	processes / file operations / dynamic code	rainlab,rainpress,rainproofread,rainstudio	
+work/raincloseout.py	3421	Closing pages in the local survey frame. The seven positions are diagrammatic. The brass dial carries six times seven marks.	read first	raincut,rainmargins,raintype	
+work/rainclouds.frag	4465	Fragment shader			
+work/raincompanion.py	11329	Offline field reading of the projection. Contains no personal paths and makes no requests until someone follows a named external source. All featured scales and routes…	read first	junealbum,raindark,rainmarshal,rainpin,rainreadglass	
+work/raincontinuity.py	6628	Watch for exposure jumps, dropped movement and discontinuities across the 4:4:4 joins inside a shot. Save colour samples of the actual graded image. Read-only access to…	read first	rainmag,rainregister	
+work/rainconvoy.py	3202	Physical RAW cameras on a bounded workstation. Keep each native screen exposure, and any rolls already photographed, unchanged. Recovers at the first frame that has no…	processes / file operations / dynamic code	rainboard,rainexpedition,rainhome	
+work/raincover.py	3151	Physical volume over the measured landscape. Cloud positions, camera height and time compression are an illustration for the two shots that precede the explicitly label…	read first	raincut,raindye,rainregister,rainrig,rainshutter,rainsky,rainwindtitle	
+work/raincut.py	3519	Paper cut of the epilogue. Integer 24 fps frames and exactly 2000 audio samples per frame. The programme is closed-open [start, end). The collection card and source cue…	read first	rainhome	
+work/raincutter.py	4631	Shoot in short groups with the same private process/memory lock as the other units. A failed group always leaves previous receipts intact.	processes / file operations / dynamic code	rainbrookfilm	
+work/raindance.py	4461	Read the water trajectory, check coordinates and state, and choose a camera-only line of sight through both tracers. No position changes. All units are nm, ps and kelvi…	read first	rainrig	
+work/raindark.py	9538	Embedded listening study. The three solo perspectives share every H.264 packet with the water section of the 430-frame scene. Original presentation and decode stamps, c…	read first	rainmarshal,rainweirphones	
+work/raindensity.py	2967	Side-by-side digital optical wedge. Compare a full, native sized camera print to a separate CUDA OIDN plus CPU OCIO conversion without applying any grade to either. All…	read first	rainhome	
+work/raindepth.py	7084	Densify the 3D reconstruction using the other real photograph. Calibrated plane sweep, high-pass normalized cross-correlation, local consensus, and piecewise surface fi…	read first	rainpose	
+work/raindetect.py	2117	Choose the strongest visible rain strikes for the effects track. The analysis is on a proxy derived directly from the 4K master.	read first	rainlens	
+work/rainditch.py	2221	Standing at the canal. Two reconstructions and an uninterrupted ascent past the log, with no numerical discharge or irrigation allotment attributed to a real channel.	read first	rainbrookfilm,rainclearance,raincut,rainmargins,rainoutdoor,rainoutletfilm,rainreach,raintype	
+work/raindredge.py	5780	For the director to see/hear the channel sequence at speed. An excerpt from the same graded digital intermediate, ending in a fade at a natural breath as we reach the e…	processes / file operations / dynamic code	handcall,rainmarshal,rainpreview	
+work/raindrift.py	3131	Read back the verified moving camera at two scales. Compare projected displacements of the seven pin feet with independent optical flow in nearby fields, and look for a…	read first	rainmag,rainregister,rainseven	
+work/raindripcase.py	1691	Quasistatic pendant drop. The meniscus profile below a wet root is integrated in meridian arc length, assuming a pinned circular footprint and axisymmetric Young-Laplac…	read first	rainhome	
+work/raindubrepeat.py	1829	Can the 12 one-code differences be reproduced across thread runs? Run two new readbacks with the same number of threads, one from each portable studio. Neither original…	processes / file operations / dynamic code	rainhome,rainredubset	
+work/raindubview.py	408	Independent, single-startup F12 proofs for the new portable sound print.	read first	rainredub	
+work/raindye.py	5986	Light printing. A narrow warm bleed surrounds photographed glints. The optical transfer and edge response affect photographs only, keeping lettering separate. All steps…	read first	raincut,rainrig	
+work/raineddy.py	7007	The live part of the canal set. Each patch gets its own diffuse plume attribute without moving the parent water mesh off its surveyed bed. Mesh dimensions are in metres…	read first	rainbench,raingully	
+work/rainentry.py	1149	Before the full postscript, the same handbook link leads to the two self-contained field experiments. Keep an independent copy for posterity.	read first	rainbranch	
+work/rainestimate.py	1556		read first	rainhome	
+work/rainevening.py	1247	Full-length no-seek screening on the local workstation.	processes / file operations / dynamic code	rainmatinee	
+work/rainexpedition.py	2226	Contact roll for each department, with native 4K capture. This is a finite film render. No scheduling or changes to app or system configuration.	processes / file operations / dynamic code	handcall,rainboard,rainhome	
+work/rainfidelity.py	1832	Record the margin kept around the axisymmetric drop between the geometrical solution, projected sensor and presentation optics.	read first	rainloam,rainpfield,rainpupil	
+work/rainfill.py	1499		read first	rainbottle,rainpour	
+work/rainfilmstrip.py	2831	Measure full gate vs regionally captured frame. Report strip boundaries separately, before any contrast, type or camera grain is applied.	read first	rainchemistry,raindensity,rainhome	
+work/rainflex.py	5791	A molecular-scale insert, water only. OpenMM, flexible TIP3P parameters, ambient liquid. Two specifically marked tracer molecules illustrate heavier isotopes. Geometry…	read first	rainhome	
+work/rainflip.py	860		processes / file operations / dynamic code	rainhousesign	
+work/rainflow.c	6117	Numerical source			
+work/rainfluidcheck.py	2270	Continuity and interface clearance in the bottle shot. Vertical surface displacement is screened for contact with the air mesh. The nominal free jet sets the volume inp…	read first	rainnegative,rainpour	
+work/rainfoley.py	22093	Sonic perspective for 四十二瓶雨. Independent of the dialogue and the music. The pressure estimate drives ONE component of the sound-design cue, not a claim to have recorded…	read first	foley,raincut,rainlens,rainpour	rainfield
+work/rainfreeze.py	7780	Camera and negative desk for the epilogue. The true 36 mm wide camera gate can be read out in windows under limited graphics memory. Motion for every exposure is evalua…	read first	rainoutlet,rainoutletfilm	
+work/rainglimpse.py	516	Short orbital runs during the CPU-only projection tests. No changes to camera settings, exposure or verification.	read first	rainledger,rainship	
+work/rainglint.py	8041	A second temporal check, run *before* the grain, overlays and fade. Find an abrupt patch of brightness, estimate how much remains after moving with it, and keep a tript…	read first	handcall,rainboard,rainchemistry,rainhome	
+work/raingrass.py	3249	The six seconds at the obstruction. The lens is outside the hand performing the work. The cut changes the viewpoint, not the timebase.	read first	rainbank,rainbrush	
+work/raingrove.py	645	Auxiliary camera for obstruction close-ups, preserving the original lighting, hydrodynamics, frame store and stock authentication.	processes / file operations / dynamic code	rainhome	
+work/raingully.py	5593	Riverlet insert. The local stone bed has a partially clogged reach. A bundle of weeds is lifted out, then loose mud is removed. Their boundary conditions change over fr…	processes / file operations / dynamic code	rainhome	
+work/raingullycheck.py	1070	Inspect free surface before adding the textures and the camera.	read first	raingully	
+work/rainhalfway.py	4600	Studio camera with the approved frame-by-frame exposure function. Only EXR integrity reading is assigned to the standalone Python. All negative functions below are comp…	processes / file operations / dynamic code	raincanal,rainproofread	
+work/rainhanging.py	17202	Just under a wet root. Art department reproduction scale is 27 to 1, so a one millimetre radius in the surface solution is 27 mm on this set. Projection is perspective…	read first	rainbench,rainporefilm	
+work/rainhead.py	3244	Frontispiece. Separate strokes emerge at the rate of falling water.	read first	raincut,rainlive,raintype	
+work/rainhearhouse.py	2157	Recover controller and seek issues in a private rehearsal. Two test leaders and an oscillator can exercise the full timebase before premiere. Only admission with the ac…	processes / file operations / dynamic code	rainhouseprobe,rainhousesign	
+work/rainhearing.py	2954	Compare all original waves with the used takes before crediting.	read first	rainhome,register	
+work/rainhill.py	5580	Under the cloud belt. Late-afternoon landscape and village, derived independently for the postscript from the geographic survey.	read first	distantfields,lens,mountainriver,pondshine,rainclimate,rainlodges,rainrig,risetile,terracevillage,windforest	
+work/rainhome.py	1274	An independent geographic postscript. Studio unit, record keeping, and reference links. No change to any frame of the parent picture.	read first	storage	
+work/rainhouseprobe.py	1909	Rehearse switching players with two visibly labelled timing leaders. Leaders stay in private temporary storage and are never distributed.	processes / file operations / dynamic code	juneprojection,rainmatinee	
+work/rainhousesign.py	3989	Issue a local continuous programme after rehearsing its actual file relationships. The browser checks both sides of publication and watches the edition at 1x.	read first	rainmatinee	
+work/raininspect.py	3811	Calibrate the AVC master against its 4:4:4 source. Measure actual picture quality, decoder compatibility and precision of the sound clock. For sample reels use the same…	read first	rainmarshal	
+work/raininterleave.py	1939	One briefly held test in the gap between two projection checks. Uses the same exclusive lock as both renderers, no parallel production.	read first		raingate
+work/rainjoint.frag	3522	Fragment shader			
+work/rainjoint.py	9687	Plate photography inside a partly illuminated joint. Coarse aperture is the solution domain. The texture maps, larger grains, tracers and light from outside are visual…	read first	lens,raincleft,raincut,rainrig,rainshutter	
+work/rainjoint.vert	805	Vertex shader			
+work/rainjune.py	784	June short, opt-in to the same production memory and camera lock.	processes / file operations / dynamic code	junedevelop,rainhome	
+work/rainjunebank.py	1708	Photometric comparison of three practical sources on the same set.	processes / file operations / dynamic code	junecut	
+work/rainjuneborder.py	3665	Subwindows for memory-constrained proof. Quantize once to a camera PNG. Every retained ray has at least 48px of denoising overscan to its left and right or uses the tru…	processes / file operations / dynamic code	junedevelop	
+work/rainjunebox.py	1039	Use an isolated Blender process for each view or inspection.	processes / file operations / dynamic code	junebox	
+work/rainjuneclear.py	1841	Use the original cycles camera as well as the original OCIO. Test on shots with full reference before a commitment.	processes / file operations / dynamic code	junedevelop,rainjuneborder	
+work/rainjunecolour.py	2453	Independent OIDN with the same precision, orientation, colour and optics.	read first	juneoverlap,rainjuneclear,rainopticalbench	
+work/rainjuneconcert.py	157	Share workstation queue with the optical unit.	read first	junestereokeys	
+work/rainjunedance.py	1796	Rehearse low-memory GPU/host routes before admitting any to the negative.	processes / file operations / dynamic code	junedevelop,rainjuneborder	
+work/rainjunedrift.py	6601	Split memory footprint in two. One physically identical camera. Render the full raw passes first and use the same OIDN/AgX processing before the existing 16-bit overlap…	processes / file operations / dynamic code	rainjunecolour,rainjuneequal,rainjunehedge,rainjunejoin,rainjuneshelter	
+work/rainjuneear.py	530	Put audio through the same resource and exhibition-room guard.	read first	juneinstruments,junelistener,junephones	
+work/rainjuneequal.py	1680	Rehearsal on equal-width sections, script signature in the RAW.	processes / file operations / dynamic code	rainjuneclear	
+work/rainjunefixture.py	1507	Exercise native chapters, text tracks and both doors of the page early, before photography is locked. The numbered, temporary counter is never used for exhibition or me…	processes / file operations / dynamic code	junerelease,raincompanion	
+work/rainjuneflags.py	1710	Photometric comparison of three practical sources on the same set.	processes / file operations / dynamic code	junecut	
+work/rainjunegels.py	1574	Display and compare all lighting studies through the actual emulsion and title masks. The earlier dresser remains available in every run.	read first	junegrade	
+work/rainjunegleam.py	3157	Compare release prints at native speed and 24-frame editorial cadence. Keep the old print as a control. Never replace, interpolate, or retime a frame within a take. Lum…	read first	junewatch,junewitness,rainjunevisor,raintype	
+work/rainjunehedge.py	3251	Expose the whole gate through two or three overlapping, stationary windows. Record every crop, weight, subpixel camera position and hash in the same lossless negative,…	read first	junedevelop,rainjuneborder,rainjuneorchard	
+work/rainjunejoin.py	3021	Expose the whole gate through two or three overlapping, stationary windows. Record every crop, weight, subpixel camera position and hash in the same lossless negative,…	read first	junedevelop,rainjuneborder	
+work/rainjunematch.py	4366	Frame comparison against the high precision 10-bit masters before encoding. The baseline is a separate colour transfer, never one of the lossy test or release encodes.…	read first	juneprojection,junerelease,juneunite	
+work/rainjuneorchard.py	1714	Photometric comparison of three practical sources on the same set.	processes / file operations / dynamic code	junecut	
+work/rainjunepost.py	411	Serialise picture work with the other film cameras and print checks.	read first	junecheck,juneprojection,junerelease,rainhome	
+work/rainjuneproof.py	287	Queue a June camera or colour check, without overlap with Cycles.	read first	junecut,juneworld	
+work/rainjunequartz.py	1632	Use the same colour pass and reference. Test smaller windows of rate variation while retaining the detail on fine impact rings. All measurements and encoded options rem…	read first	rainjunesilver	
+work/rainjuneshelter.py	3239	Expose the whole gate through two or three overlapping, stationary windows. Record every crop, weight, subpixel camera position and hash in the same lossless negative,…	read first	junedevelop,rainjuneborder,rainjuneskygap	
+work/rainjunesilver.py	3024	High detail print tests, one shared colour pass per roll. Protect low-energy reflected light and very short rain streaks. A quantiser weight acts on this image only. Ke…	read first	juneprojection	
+work/rainjuneskygap.py	1712	Photometric comparison of three practical sources on the same set.	processes / file operations / dynamic code	junecut	
+work/rainjunetest.py	1510	Local only. Repeat the score on the exact offline print.	processes / file operations / dynamic code	junecut,raincompanion	
+work/rainjunetile.py	1145	Used only to profile Cycles' tiled memory usage on the actual sets. Always separate the proof from the negative.	processes / file operations / dynamic code	junecut	
+work/rainjunevisor.py	5281	One protected camera. Distinct source record for the entire 90 frame retake, continuous at 139 effective scene samples per second. The lighting, sensor, 123-sample four…	processes / file operations / dynamic code	juneatmos,junecheck,juneplan,junevisor,rainjunecolour,rainjuneequal,rainjuneshelter	
+work/rainjunewalled.py	1712	Photometric comparison of three practical sources on the same set.	processes / file operations / dynamic code	junecut	
+work/rainjunewick.py	6162	Split memory footprint in two. One physically identical camera. Render the full raw passes first and use the same OIDN/AgX processing before the existing 16-bit overlap…	processes / file operations / dynamic code	rainjuneclear,rainjunecolour,rainjunehedge,rainjunejoin,rainjuneshelter	
+work/rainlab.py	8991	Camera and negative desk for the epilogue. The true 36 mm wide camera gate can be read out in windows under limited graphics memory. Motion for every exposure is evalua…	read first	rainrack,rainrackfilm	
+work/rainlaboratory.py	9571	A half-femtosecond source tape projected through a thin lens. Markers are chosen because they can be seen together. Surrounding molecules on the camera side are cut awa…	read first	raincut,rainrig,raintype	
+work/rainleader.py	4019	Projector rehearsal only. Independent 24-tick clock slate, real sound and captions. Never part of any picture negative or delivery.	processes / file operations / dynamic code	raincompanion	
+work/rainleaks.py	2926	Transmission through an irregular gap in the upper canopy. Numerical gobo for the specular component of two white reflectors. None of these values depend on the filmed…	read first	rainhome	
+work/rainledger.py	1750	Print a list of shots in bounded blocks with interleaved use of the machine by the main unit. A spool can be resumed at any time.	read first	rainnegative,rainregister,rainship	
+work/rainlens.py	3641	Edit choices for the observational cutaways. Playout positions are source frame numbers, monotonically increasing without repeats. 1:1 is a 24 fps film conform. No opti…	read first	raincut,rainranges	
+work/rainlistenalone.py	1522	Audible preview only, not a separate release track.	read first	raindark	
+work/rainlistener.py	3565	Binaural trajectories from measured shot positions. Camera-local axes are right, up, back. We keep the camera horizon (including roll), account for the forward pitch of…	read first	brook,raincut,rainglint,rainwrist	
+work/rainlittle.py	1683	Print a list of shots in bounded blocks with interleaved use of the machine by the main unit. A spool can be resumed at any time.	read first	rainnegative,rainregister,rainship	
+work/rainlive.py	5514	Time-conform documentary cutaways without synthesising new content. Decode progressive Y'CbCr once in display order, retain source PTS, and reconstruct the 4:2:0 sensor…	read first	raindye,rainlens,rainrig,rainshutter	
+work/rainloam.py	4088	Developed Cycles plates go through the same wide print as the exterior shots. Read each receipt before touching the texture.	read first	raindye,rainporefilm,rainrig	
+work/rainlodges.py	16160	Quanfuzhuang on a changing slope. Spatial arrangement inferred from cover and relief, never a cadastral reconstruction. The two neighbourhoods are a period study after…	read first	eaves,rainhome,villageyard	
+work/rainmag.py	7132	4:4:4 integer photography. A deliberately single conversion from display-referred RGB to BT.709 limited range. Every plane is compared to the decoded image after the re…	read first	raincamera,raincut,rainrig	
+work/rainmargins.py	4614	Check label safe area against moving geometry in the molecule and air scenes, accounting for angular size and the widest lens aperture. Caption baseline reserved below…	processes / file operations / dynamic code	rainlaboratory,raintype,rainwinds	
+work/rainmarshal.py	14006	24 frame and 48 kHz projection master of 四十二瓶雨. A single picture compression pass. The lossless camera stock, packet sequence, chapter marks and original sound negative…	processes / file operations / dynamic code	raincaps,rainmag,rainregister,rainwire	
+work/rainmatinee.py	10362	The Water programme. One offline HTML in the top folder, no streaming service. No change to any sound, frame, edit or authored MP4. The browser uses the files by their…	processes / file operations / dynamic code	dossier,junecues,junecut,listencues,rainchapters,raincompanion,rainhousesign,storage	
+work/rainmeasure.py	4626	Shoot in short groups with the same private process/memory lock as the other units. A failed group always leaves previous receipts intact.	processes / file operations / dynamic code	rainrackfilm	
+work/rainmeniscus.py	10508	Can a viewer read the rain from the photograph? Measure each liquid transition and the engraved scales *from the picture*. Project only the nominal positions of dry tub…	read first	handcall,raincut,rainhome	
+work/rainmeter.py	2028	Developed Cycles plates go through the same wide print as the exterior shots. Read each receipt before touching the texture.	read first	raindye,rainrackfilm,rainrig	
+work/rainmill.py	4643	Shoot in short groups with the same private process/memory lock as the other units. A failed group always leaves previous receipts intact.	processes / file operations / dynamic code	rainoutletfilm	
+work/rainmonths.py	833	One card per month, to sit beside each row of the collection.	read first	rainhome,raintags	
+work/rainmuseum.py	12044	Rehousing the rain unit in four Blender sets, without scripts or caches.	processes / file operations / dynamic code	cine,raincabinet,rainhanging,rainpress,rainrack,rainroom	
+work/rainmusic.py	17076	Original chamber score for 四十二瓶雨. Six short traversals of seven plucked notes. The 24 fps timebase and the air path are also clocks for the two answering figures. The s…	read first	raincut,rainhome,rainview,score,scorelib	
+work/rainnegative.py	4039	Private negatives and their data receipts. A frame is considered complete when its geometry/source manifest, 16-bit PNG header, size, file terminator and SHA-256 all ag…	processes / file operations / dynamic code	raincut	
+work/rainopening.py	5635	For the director to see/hear the first six shots at speed. An excerpt from the same graded digital intermediate, ending in a fade at a natural breath before the camera…	processes / file operations / dynamic code	handcall,rainmarshal,rainpreview	
+work/rainopticalbench.py	7688	Independent comparison camera for the AgX composites. No automatic insertion or modification of the accepted camera rolls. A streaming CUDA OIDN + OpenColorIO check on…	read first	rainhome	
+work/rainopticalpad.py	7731	Independent comparison camera for the AgX composites. No automatic insertion or modification of the accepted camera rolls. A streaming CUDA OIDN + OpenColorIO check on…	read first	rainhome	
+work/rainoptics.py	2586	For the atom close-up carry the projected circle of confusion in the fourth channel. At oblique angles a resolved glint can be far smaller than the distance between two…	read first	rainlaboratory	
+work/rainorbit.py	5321	Rendering the wind experiment. A geocentric camera, displaced spherical patch, thin cloud layers modulated by the reanalysis, then atmospheric path integration. Albedo…	read first	raincheck,rainview	rainplanet
+work/rainorbital.frag	74	Fragment shader			
+work/rainorbital.vert	748	Vertex shader			
+work/rainoutdoor.py	2067	Developed Cycles plates go through the same wide print as the exterior shots. Read each receipt before touching the texture.	read first	raindye,rainoutletfilm,rainrig	
+work/rainoutlet.py	3810	An independent reverse shot in the existing notched-log set. The whole 6.21 second rise uses less than one pass through the 60 Hz water solution. The lens advances upst…	read first	brook,cine,rainoutletfilm,rimcache,spillbox,weirproof	
+work/rainoutletfilm.py	4042	Private negatives and their data receipts. A frame is considered complete when its geometry/source manifest, 16-bit PNG header, size, file terminator and SHA-256 all ag…	processes / file operations / dynamic code	raincut	
+work/rainpadtest.py	2984	Test projection light and denoise transference on an independent central slice, or on a full gate through two optical processes.	read first	rainopticalpad	
+work/rainpan.py	5216	Two fields above the trees. A second photographic pair with separate cameras, orientations, depths and colour balance. Only make short excursions along a fraction of th…	read first	raincut,rainrig,rainstereo,rainvalley	
+work/rainpanproof.py	4854	Signal tests for the third Mandarin track, using only synthetic probes where the reference transfer function is measured directly. Never public.	read first	rainseat	
+work/rainparlor.py	7061	TV print of the Water programme. No geometry change to a single shot. Two sets of colour-timed 10-bit camera negatives -> 1080 soft matte, then the native third film sp…	read first	juneprojection,rainboxseat,rainhome	
+work/rainparloraudience.py	1709	Native 1x viewing of the local programme after packet validation.	processes / file operations / dynamic code	rainparlorproof	
+work/rainparlorclock.py	2279	Special container clock for a 53-frame Soho street shot. The legacy movie timescale rounds an edit to 2.208 seconds. Keep the source bytes sealed and independently veri…	read first	rainparlor	
+work/rainparlorjoint.py	7148	Splice independent reels after the camera gate and timing checks. The master has a single track clock. The two boundaries are 592.875 and 802.875 seconds, respectively.…	read first	rainparlorclock,rainparlorplay	
+work/rainparlormix.py	3135	A fully continuous PCM-derived stereo and an international music-and-effects mix. The already signed continuous binaural track is included at mux time.	read first	junerelease,rainboxseat,rainparlor,rainscreening	
+work/rainparlorplay.py	4963	Mux and playback checks for the living-room edition.	read first	juneprojection,junerelease,parlorcaptions,rainboxseat,rainparlor,rainparlormix	
+work/rainparlorproof.py	5299	Clock and decode proofs for the uninterrupted showing. Every frame in the unsplit file is compared to its source after AVC decode.	read first	junecheck,junecut,rainparlorjoint	
+work/rainparlortype.py	3722	Render a sample from every cue in all four delivered text streams using the system's DirectWrite fonts and libass. This is only a projection test. No characters, titles…	processes / file operations / dynamic code	juneprojection,parlorcaptions,rainparlor	
+work/rainpeel.py	1437	Which of the ballistic fragments cross a visible portion of the frame? Ray tests include the moving clod and blades as occluders.	read first	rainreed,rainshaftsurvey	
+work/rainpendant.py	6349	Axisymmetric water on the underside of a root. Physical equilibrium at the start and a volume-conserving, staged separation. From then on the drop centroid is ballistic…	read first	raindripcase	
+work/rainpfield.py	2473	Footprint of the projected water surface on the macro sensor. Measure the proximity of the soil and the *actual* drop to the soft field. Validate all 151 recorded camer…	read first	rainglint,rainporefilm	
+work/rainpin.py	3821	An optical bench for an axisymmetric drop. The stills in a film edition all come from the multiplexed piece, at their integer PTS. The ODE curves and measurements share…	read first	rainporefilm	
+work/rainpins.py	1243	Review the paused handheld and desktop camera benches as delivered.	processes / file operations / dynamic code	raincompanion	
+work/rainplate.py	3714	"Stream the original 21600-square BMNG plates once. Coordinate conventions: Colour, geographic 15"" edge-aligned pixels, top-left (67.5,41). Elevation on 512-square 3857…"	read first		rainrock
+work/rainplumb.py	2148	Match the actual, interpolated camera poses to the survey. Tests the full Blender scene as well as the independent triangle collision analysis. Native radii and camera…	read first	rainarch,rainreed,rainshaftsurvey	
+work/rainporefilm.py	4242	Private negatives and their data receipts. A frame is considered complete when its geometry/source manifest, 16-bit PNG header, size, file terminator and SHA-256 all ag…	processes / file operations / dynamic code	raincut	
+work/rainpose.py	5405	Estimate relative calibration without known camera positions. These images are different in light and surface reflection. Fit geometry to stationary ridgelines, structu…	read first	rainstereo	
+work/rainpour.py	4135	Filling and release in macro. A tapered free jet in slow motion feeds a depth-integrated surface model in the 21 mm throat. The volume increment is set by Q and area. T…	read first	rainvessel	
+work/rainpress.py	8991	Camera and negative desk for the epilogue. The true 36 mm wide camera gate can be read out in windows under limited graphics memory. Motion for every exposure is evalua…	read first	rainnegative,rainroom	
+work/rainpressing.py	1649	Print a list of shots in bounded blocks with interleaved use of the machine by the main unit. A spool can be resumed at any time.	read first	rainnegative,rainregister,rainship	
+work/rainpreview.py	6227	Sample print from the same indexed rolls as the postscript. Keep local captions and optically clean head and tail, verify every frame.	processes / file operations / dynamic code	rainmag,rainregister	
+work/rainprint.py	8634	Premix / final mix for the short. All printed at 48 kHz. Music and effects with no dialogue is a separately balanced track. Neither version includes narration from the…	read first	master_sound,raincut	
+work/rainprojection.py	2455	Verify chapter landings against the decoded device references. Read sound and subtitle clocks independently of the approval report.	read first	rainmarshal	
+work/rainproofread.py	3910	Standard SHA-256 file receipt provider for the 270 MB EXR scans. The Blender and standalone Python runtimes are checked independently. Only a newly exposed RAW is eligi…	processes / file operations / dynamic code	rainhome,storage	
+work/rainpupil.py	3034	Tests for the lateral falloff of the macro lens. The clear centre tracks the camera move. No blending or geometric re-sampling of the drop.	read first	handcall,rainporefilm	
+work/rainrack.py	9125	Rain/evaporation visualisation. A studio measuring cabinet designed for the film. All displayed measurements are depths above the same local zero. All dimensions below…	read first	rainshop	
+work/rainrackfilm.py	4148	Private negatives and their data receipts. A frame is considered complete when its geometry/source manifest, 16-bit PNG header, size, file terminator and SHA-256 all ag…	processes / file operations / dynamic code	raincut	
+work/rainrag.py	5254	Torn bank of wet earth. Rough glints are tied to the actual metal, not pasted on the frame. Loose silt grains peel off in world space.	read first	rainbrush,rainwrist	
+work/rainranges.py	3414	Temporal source inspection, frame-accurate clip choices. The drop-frame metadata of some NTSC rushes does not change frame order. Camera originals remain intact. A 24 H…	read first		rainstock
+work/rainrapids.py	6757	Three direct field layers at the falls. The shift in the original Ohanapecosh recording inside the previous left cue was audible at very close range. Remain inside one…	read first	foley,rainfoley,rainlistener	
+work/rainreach.py	2073	Developed Cycles plates go through the same wide print as the exterior shots. Read each receipt before touching the texture.	read first	rainbrookfilm,raindye,rainrig	
+work/rainread.py	2405	Field-essay voice and Chinese dialogue cue sheet, no cut points imposed until we can hear the whole reading. Input tags all start with 'wet'.	read first	editvoice,narrate,rainhome	
+work/rainreadercheck.py	3626	The receipt is calculated only once Blender has finished writing each file. Check byte checksums via a second interpreter on a saved file, then check that an independen…	processes / file operations / dynamic code	raindensity,rainnegative,rainproofread	
+work/rainreadglass.py	2109	A contact print of the middle of March. Read a whole graduation by sliding a hairline across the exact shot, not a redrawn illustration. The default study is on the lef…	read first	rainmeniscus	
+work/rainreap.py	666	Auxiliary camera for obstruction close-ups, preserving the original lighting, hydrodynamics, frame store and stock authentication.	processes / file operations / dynamic code	rainhome	
+work/rainrecord.py	4485	The book beside the samples is a new prop. The two totals are published values. No invented monthly measurements or signatures.	read first	rainhome,raintags	
+work/rainredub.py	3352	Re-house the four original cameras in the matching score edition. Only ever upgrade the public file if all three copies of the earlier edition and both of the upgrade s…	processes / file operations / dynamic code	raincabinet,raintable,rainwire	
+work/rainredubset.py	5117	Replace the four sound datablocks and the audio credits in a fresh copy. Use all camera, geometry, image, isolation and mix checks untouched. No Python, sound paths or…	read first	rainblendaudit	
+work/rainreed.py	5726	New negative for the cleaning action. Resting obstruction, hydrodynamics, camera and existing textures stay registered with the reverse angle. The hilt and the swing ar…	read first	raincanal,rainrag,rainwrist	
+work/rainreedroll.py	4622	Shoot in short groups with the same private process/memory lock as the other units. A failed group always leaves previous receipts intact.	processes / file operations / dynamic code	rainbrookfilm	
+work/rainregister.py	6182	Index of production units. No edits to the picture assembly can silently change the negative used by an already verified reel.	processes / file operations / dynamic code	basinlayers,raincheck,raincut,raindye,rainlens,rainlodges,rainmag,rainnegative,rainstereo,raintype	rainplanet
+work/rainrehouse.py	4029	Matching packed copies of all four studios in the Fern edition. The previous projection, proof files and mobile copy stay in the library. Only a previously issued studi…	read first	rainredub	
+work/rainrelease.py	6382	One-copy release of the documentary coda and offline companion. The two public files can also be rechecked after selecting a fresh browser.	read first	raincompanion,raindark,rainentry	
+work/rainreturntrip.py	808		processes / file operations / dynamic code	rainhousesign	
+work/rainribs.py	6313	Limit temporal folding on moulded grip ribs in a moving camera. A test on the true 16-bit shots. Keep the original image, pose, numbers, seals and silhouette. The actua…	read first	handcall,rainnegative	
+work/rainridge.py	4919	Quanfuzhuang from a measured relief and the seven approximate positions in the published sketch map. Horizontal co-ordinates and elevations are separate measurements. P…	read first	lens,mountainriver,raincut,rainhill,rainrig,raintype	
+work/rainrig.py	2504	The epilogue uses a consistent 36 mm gate and a 2.4:1 delivery gate. Intermediate float RGB is display-referred, without type or sound. Small proof frames saved directl…	read first	lens,rainhome	
+work/rainripples.py	6641	Optical finish to the wet section. Sub-grid ripples, foam and the colour of a small plume are purely visual cues. Each parcel that appears to ride the current is integr…	read first	raingully	
+work/rainroad.py	3241	Reference data for the geographic epilogue. Blots recover only the centres of the printed circles in fig.1, not the investigators' GPS fixes. Vertical labels follow the…	read first	rainhome	
+work/rainrolltest.py	1601	Test all chapters in their final file locations and both states of the player. Recheck exposure metadata against every chapter and sample frame.	processes / file operations / dynamic code	rainchapters,rainhousesign	
+work/rainroom.py	4589	Four physical arrangements in the shelter. Count is a full array of six months, back to front. The first row seen by the moving front camera therefore carries the April…	read first	rainfill,rainshop	
+work/rainroomprint.py	4393	The normal and dialogue-free projections get the same three live streams as the headphones. No time change. Print only the new insert and prove the PCM of every other s…	read first	master_sound,rainseat	
+work/rainroomsize.py	981	Estimate the development size of final cylinders, using the same lossless bit depth and filters. Sampling entirely in memory.	read first	rainhome	
+work/rainroots.py	4632	Shoot in short groups with the same private process/memory lock as the other units. A failed group always leaves previous receipts intact.	processes / file operations / dynamic code	rainporefilm	
+work/rainrulers.py	4334	Print the sticks in *millimetres*. Each graduation denotes an equivalent depth. Monthly details are estimates from Xu et al., Fig 6. The two seasonal levels are quoted…	read first	rainhome,raintype	
+work/rainrush.py	2141	Single thread dailies of ungraded shots. Fit letterboxed or scope crop.	read first		rainstock
+work/rainscreening.py	4342	Independent end-to-end listening and time checks for the epilogue.	processes / file operations / dynamic code	rainmarshal	
+work/rainscrubtest.py	747		processes / file operations / dynamic code	rainhousesign	
+work/rainseam.py	3476	Reassemble separate native Cycles sensor regions with shared overlap. Geometric alignment is checked before the single denoising pass. Only allocated, accounted motion…	read first	rainoutletfilm	
+work/rainseat.py	7414	Third selectable Mandarin track for the postscript. The centre narrator and camera edit are locked to the numbered stereo performances; only the direction, depth and ha…	read first	master_sound,rainprint,rainspatial	
+work/rainseven.py	5928	Seven collected samples. The top of each brass needle carries the same handwritten number as the strip of paper on the bottle. Auto-check the separation of text from al…	read first	rainmargins,rainridge,raintype	
+work/rainshadowcheck.py	2191	Match the actual, interpolated camera poses to the survey. Tests the full Blender scene as well as the independent triangle collision analysis. Native radii and camera…	read first	rainarch,rainshaftsurvey,rainwillow	
+work/rainshaftsurvey.py	3931	Re-evaluate both rigid tools and the reach of the bank in millimetres. No material changes. Orthographic analysis uses the same boulders seen in the perspective shot; d…	read first	raincanal,raingrass	
+work/rainsheaf.py	1574	One briefly held test in the gap between two projection checks. Uses the same exclusive lock as both renderers, no parallel production.	read first		raingate
+work/rainshimmer.py	2231	Two kinds of reflected light. Independent of frame dimensions. Log the 8-bit-equivalent light levels, area of broad white reflections and the median of the local frame-…	read first	rainbrookfilm,rainhome	
+work/rainship.py	4641	Shoot in short groups with the same private process/memory lock as the other units. A failed group always leaves previous receipts intact.	processes / file operations / dynamic code	rainnegative	
+work/rainshop.py	9047	The desk looking towards wet fields. All the evidence-bearing props are a reconstruction, as are the room, stationery and rain.	read first	rainbottle	
+work/rainshutter.py	3055	A rotating sector with deterministic, centred sample patterns. Accumulate in a linear space before a single print of lettering and grain.	read first	raincut,rainrig	
+work/rainsighting.py	2284	Preparation for the close-up of clearing the channel. All lengths mm. Raster elevations suggest candidate motions. They never certify contact, which is checked on evalu…	read first	rainhome	
+work/rainsightline.py	4366	An independent projector check. This variable-rate slate is internal only. Check the placement of real language-track text with the same aspect ratio, real dates, first…	processes / file operations / dynamic code	raincompanion,rainhome,rainmeniscus	
+work/rainsky.py	5268	A cloud crossing in the illustrative valley. Densities are optical and artistic. Downstream AIR cameras use their own reanalysis data.	read first	lens,raincut,raindye,rainridge,rainrig,rainshutter,rainvapour	
+work/rainsoft.py	3637	Print both revised 48 kHz programme tracks from individual clean performances. The former programme is used only for a null check. Speech and instruments are taken from…	read first	master_sound,raincanopy,rainseat	
+work/rainsoftprints.py	5517	Update only productions previously made in this project. Keep exact copies of the archived previews; preserve video packet bytes. Rollback source files and new prints e…	read first	raindark,rainmarshal	
+work/rainsoil.py	3643	Shooting script for the cut below ground. The tracer particles are illustrative. The residence-time estimate comes from Wei et al. (2024), not from either of the two op…	read first	raincut,raindye,rainjoint,rainloam,rainmargins,rainporefilm,raintype	
+work/rainspace.py	1791	Read-only space check confined to our production reels. Never open user documents.	read first	rainhome	
+work/rainspatial.py	8500	The ear at the waterline. Individual performances are encoded from source before any panning, level automation or room returns. All means of space are independent of th…	read first	capsule,foley,parterre,rainbearing,raincanopy,rainfoley	
+work/rainspool.py	2271	One guarded camera turn. Close the gate before decoding. Never use an unchecked buffer as editorial stock, even on a resumed run.	processes / file operations / dynamic code	rainback,raincamera,rainhead,rainlive,rainmag,rainregister,rainrig	
+work/rainstage.py	1759	Private Blender launcher. Use via raingate so other film units can share the same light lock and per-process watchdog.	processes / file operations / dynamic code	rainhome,rainstream	
+work/rainstereo.py	3705	Photographic reconstruction in a local, arbitrary 3D reference frame. Find shared image observations between real aerial exposures by Fu Shan Un. The camera metadata wa…	read first	rainhome	
+work/rainstitch.py	3474	Reassemble separate native Cycles sensor regions with shared overlap. Geometric alignment is checked before the single denoising pass. Only allocated, accounted motion…	read first	rainnegative	
+work/rainstream.py	2851	Independent full-precision development, same original OIDN high, auxiliary passes, AgX and look transform. Raw images are closed only after the new RGB16s have been re-…	read first	rainchemistry,rainopticalbench	
+work/rainstudio.py	8251	Camera and negative desk for the epilogue. The true 36 mm wide camera gate can be read out in windows under limited graphics memory. Motion for every exposure is evalua…	read first	rainhanging,rainporefilm	
+work/rainsun.frag	7396	Fragment shader			
+work/raintable.py	6557	Validation and release for the four self-contained Blender scenes.	processes / file operations / dynamic code	raincabinet,rainnegative,rainporefilm,rainrackfilm	
+work/raintags.py	5261	Invented paper labels for the field study reconstruction. One rain bottle per altitude and sampling month, no logos, no signatures or facsimiles. Dimensions of the imag…	read first		rainletters
+work/raintrace.py	5979	Backwards integration through a 6-hourly 1-degree ERA5 analysis. Pressure is used as the vertical coordinate. ODEs use a rotating-Earth geographic basis; u and v are ea…	read first	rainroad	rainair
+work/raintrialbook.py	824	Read a second copy of the templates for private listening tests. No changes to an existing preview or to a signed house.	read first	rainmatinee	
+work/raintricot.py	8702	Explicit optical intermediate for a single lateral camera move. Never relabel a camera capture. A check binds both the native Tin film and its motion-limited print to t…	read first	rainglint,rainribs	
+work/raintwist.py	473		processes / file operations / dynamic code	rainhome	
+work/raintype.py	5387	Movable projected labels and photographic titles. Float coordinates are in reference-gate pixels, with the origin at the upper left. Glyph positions are fixed across th…	read first	rainrig	
+work/rainvalley.py	6855	Final shot, virtual left camera moving towards measured exposure A. Two drone plates, relative 3D reconstruction. Photographs credited to Fu Shan Un. Missing sky outsid…	read first	rainrig,rainstereo	
+work/rainvapour.py	2168	Small, periodic 3D noise field. The cloud cover, illumination and local velocity are illustrative. They are not ERA5 humidity measurements and are not read by the parce…	read first	rainrig	
+work/rainvellum.frag	3239	Fragment shader			
+work/rainvelvet.py	410	1x, with no playback jumps, from a copy awaiting release.	read first	rainevening,rainhousesign	
+work/rainvessel.py	2740	A generic unbranded 100 mL field bottle. Millimetres in the manufacturing drawing. No manufacturer or exact model is known. Volume at the flat liquid surface is integra…	read first		
+work/rainview.py	4435	Orbit camera, clock and annotation transforms use one Earth model. Each curve traces a pressure-coordinate integration, projected onto the surface. Lift in the shot is…	read first	raincheck,rainrig	
+work/rainvisit.py	1307	Use a fresh isolated browser for the local reading room proof.	processes / file operations / dynamic code	raincompanion	
+work/rainwater.frag	7046	Fragment shader			
+work/rainwater.vert	877	Vertex shader			
+work/rainweirphones.py	4882	A listening study inside the field diary. The four-channel buttons select the same underlying film sound before music or speech. Individual jets return the direct track…	read first	master_sound,rainmag,rainseat,rainwire	
+work/rainwillow.py	5906	Break up the rectangular edge of the reflections. The sky gap remains fixed, moving water does the optical work.	read first	cine,rainreed	
+work/rainwillowroll.py	4625	Shoot in short groups with the same private process/memory lock as the other units. A failed group always leaves previous receipts intact.	processes / file operations / dynamic code	rainbrookfilm	
+work/rainwinds.py	8767	Two wind paths, one geocentric camera. Display airborne tracks planimetrically at a constant offset, independent of the depicted changes in air pressure. Each bead mark…	read first	rainorbit,raintype	
+work/rainwindtitle.py	1474	The original trajectory study occupies a separate shot from our new pair of runs. The diagram displays a fraction of modelled paths only.	read first	raincut,rainmargins,raintype	
+work/rainwire.py	4900	The timed three-track prints. All share the latest water sounds. Headphone projection stays separate from stereo and the music and effects print. A rehearsal carries a…	read first	raincanopy,rainhome,rainmarshal,rainseat	
+work/rainworld.glsl	1108	Shared shader code			
+work/rainwrist.py	537	Tool choreography at full scene scale. The first tool hooks in from a diagonal across the current. The second scoop clears the high lip on the upstream face of a near-b…	read first		
+work/reachescan.py	5516	Compare relief, georeferenced CHMv2 and true-colour sources along the rivers. UTM coordinates relative to the existing film tiles. Report actual coverage and dates befo…	read first		canopymap
+work/readinglight.py	6331	Compare strokes against their immediate surrounds on every exposed frame. Use the independent alpha plate to locate the type. Contrast estimates use luma only on a disp…	read first	lowerthird,voltage	
+work/readlight.py	3238	Check final projected letterforms against the dark edge of their own halo. Inspect all full-brightness frames in each actual encoded proof. The metric is a contrast dia…	read first	cut,storage,titler	
+work/readthrough.py	2631	Title readability and subtitle sync, checked on the actual AVC master. Checks decoded pixels at every frame against the plate and letter edges. Keep separate from the p…	read first	cuebook,lowerthird,readlight	
+work/recombine_test.py	1452	Confirm all packet data and presentation times survive packaging the feature reels. Checks order, size, duration, decode times and contents for AAC and encoded picture.	read first	cuebook	
+work/record.py	4982	Master the original score with precise seek points, chapter names and cover.	read first	handbill,observatory,provenance	
+work/reedangle.py	2624	Plan travel and depth of field from a sweep of the actual animation. Camera motion stays analytic. No automatic reframing on rendered pixels.	processes / file operations / dynamic code	storage	
+work/reedbed.py	6751	Clumps of sedge and wind-bent grasses. Time measured in seconds.	read first	alluvium,cine,otero,rill	
+work/reedclay.py	7206	Experimental wet-clay tablet. Coordinates within the solver in millimetres. Prebaked deforming mesh tracks the swept corner of a split reed. A wedge cut, compression an…	read first	storage	
+work/reedstage.py	5227	Supervise intact Cycles negatives on a drive with competing memory demands. Each completed frame is retained. If a batch gives way to another app, continue at the next…	processes / file operations / dynamic code	handcall,storage	
+work/reelmatch.py	6401	Render each affected section on its own exact R2 decoder boundaries. Re-encode the entire revised 4:4:4 negative in each case, even the handles and dissolves. Reuse all…	read first	filmjoin,projection,reels,ridgeexhibit,tenbit	
+work/reels.py	3984	Assemble the negative and check handles before enabling the release encodes.	processes / file operations / dynamic code	editions,printfilm	
+work/referencecheck.py	5030	Check the *identity* of references from the shot index, timeline, and six close readings. A URL can exist and still point to the next item in a list.	read first	chronicle,editions,guidewords,handbook,provenance,traces	
+work/regcheck.py	2599	Sweep the actual vertex mesh and compare the local metric to its derivatives.	read first	atlasbend,cut	
+work/register.py	8398	Consolidated screen credits. No network needed to open the edition.	read first	aerialrefs,editions	
+work/registration.c	4063	Numerical source			
+work/registration.py	5304	Keep each exposure independent. The central image supplies the geometry, other real exposures are weighted measurements with local motion + signal priors.	read first	cut,orbitals,skyfix,storage	
+work/relief.py	3071	A depth proxy for each moving camera on location imagery. Reconcile image-space disparity with stereo control. All single-image depths are estimates for parallax only,…	read first	stereoscopy	
+work/reliefdata.py	1724	Height estimates used for shallow relief staging of the catalogue photographs. These meshes are interpretive lighting aids. They are never measurements of the objects.	read first		
+work/renderqueue.py	1248		processes / file operations / dynamic code	intermission,storage	
+work/reopen.py	2978		read first	museum	
+work/reprintchecks.py	1444	Compare the seven new camera negatives against the first-release reels, checking every frame and recording all scene-local differences.	read first	cut,lastlight,reels,voltage	
+work/reprise.py	4112	Optical conform of the minute-long overture to the original final camera rolls.	read first	interlude,printfilm,titler	
+work/republish.py	2361	Preserve the signed-off first print on D. Copy the revised print under a private name on C. A single rename switches the presentation without opening or truncating the…	read first	cuebook,lastlight	
+work/reserve.c	6046	Numerical source			
+work/reshoot_school.py	1759	Second underwater negative at 96 aperture samples. Submit I2 only on a clean scan.	processes / file operations / dynamic code	storage	
+work/retrack.py	1131		processes / file operations / dynamic code	storage	
+work/returnstock.py	4144	Reclaim render-to-grade transfer buffers after their matching 4:4:4 master and *all* projection splices are complete. Keep source data, shaders, uniforms, photographic…	processes / file operations / dynamic code	flightstore,northlight,reelmatch,voltage,windroom	
+work/reversal.py	2952	NASA ERTS 1973 60i telecine to a 24 fps plate. Keep dirt and grain.	read first	opticalbench	
+work/revise_weir.py	2910	Insert a more specific description of the traditional 'mouth' unit without moving a single cut.	read first	aperture,cuebook,editvoice,storage	
+work/revisiontest.py	1137	All three R2 prints are checked before publication. Run 'test' then 'metrics'.	read first	finalproject,recombine_test	projection_run
+work/revue.py	2055	A continuity and cut review of the finished feature (after delivery). Use three points per shot and sample from the final picture, not the negatives.	read first	cuebook,cut,thirdlight	
+work/ridgecompare.py	5092	Every affected 4:4:4 reel compared to the archived second print, isolating the intended picture changes, including both dissolves. Record the nearest frames, mean luma…	read first	bearingcontrol,chronicle,contactprint,cut,fallbinder,reels,ridgeprint,sluice,voltage	
+work/ridgeexhibit.py	2603	R3 projection. Keep the previous picture, mixes and releases. Preserve all music, sound mixes, CC timing, chapter boundaries and the 24 Hz clock.	read first	projection,reels,ridgecompare,ridgeprint,tenbit	
+work/ridgeinspect.py	3257	Release review for R3 with receipt files. Each film, the reassembled master, the original audio, the subtitle clock, the survey metadata and both hardware and software…	read first	recombine_test,ridgeexhibit	projection_run
+work/ridgeprint.py	3979	Third negative and the incoming checks. All writes to current movie paths are atomic. R2 and R1 links and their original paperwork are protected.	processes / file operations / dynamic code	contactprint,editlist,flightstore,handcall,printfilm,reels,thirdlight	
+work/ridgetransfer.py	3819	Stage each approved file beside the cinema folder and replace one directory entry at a time. Retain every file the user has seen. A public version changed by the user i…	read first	cuebook,editlist,handfinish,republish,ridgeinspect,shortseal,thirdlight	
+work/rill.py	20282	A compact carved irrigation divider in the field. Units in m. The flowing surface uses a ballistic nappe with capillary oscillations and independent gravity waves. Cine…	read first	cine,cypress,scenes	
+work/rillmix.py	5277	A seamless five-stem cue for the three fixed water studies. Three individual streams, stereo woods and a few close splashes. The branch faders change amplitude smoothly…	read first	brook	
+work/rimcache.py	4397	Sparse temporal form of the analytic sheet for brief exposures. The change of basis is exact for all points of every shutter interval, including intermediate motion-blu…	read first	brooklens,graft,spillbox	
+work/rimdata.py	2604	Registers arcs on the tablet with the image on the space camera. Both points and film gate are in multiples of the reference photograph.	read first	scribelens	
+work/rimlines.py	4087	A 3DEP line of sight across the San Andres mountains. Adaptive angular aperture and range binning preserve the occlusion silhouette of the full-resolution source withou…	read first	storage	
+work/risetile.py	4905	Adaptive ground tessellation for the independently flooded rice terraces. Mesh density is decided for the entire take, with the edges between densities stitched in worl…	read first	basinlayers,lens,mountainriver	
+work/riverbend.py	813	Short overlapping exposure. Sunlit wavelets appear a few frames before bare ground. The stars persist longest in the shade of the trees.	read first	astromatch,cut,grade	
+work/rivergeo.py	3613	Run a priority flood and accumulate D8 contributing areas on a local elevation grid. All rivers here are potential drainage lines, not a cadastral or canal survey.	read first		
+work/riverlight.py	4781	Local texture of the selected reach. Red stores distance from the continuous curve in metres, green the along-stream station in kilometres. All control vertices are the…	read first	littleriver	
+work/rivers.py	8488	Reproject the historical reference shoreline and modern river centre lines. Hand traced from EO's own approximate 1960 reference line, not an area estimate.	read first		
+work/riversoflight.py	1726	Projection test of 42:23 to 58:22. Carries the same mix as the film, with fade handles at the ends for a stand-alone review.	processes / file operations / dynamic code	editions,printfilm,register	
+work/riversurface.py	1143	Colour derived from the water mask only. Reduce bright ghosts left by ships in the source raster.	read first	confluence	
+work/roadmark.py	3145	Place names following the two brass pins in the London move.	read first	titler	
+work/roadtrial.py	973		read first	cut,roadmark,titler	
+work/rollsound.py	2474	Street insert. Drive two resonant bodies from the computed tyre travel.	read first	foley,rut	
+work/rolltest.py	1309		read first	vsebasics	
+work/roomstone.py	3977	A/B the brush without affecting the other chapters or score.	processes / file operations / dynamic code	foley,gallery,palmsound,soundedit,storage	
+work/rushes.py	9955	Sequential film sources and handles. Do not silently substitute missing media on the master.	read first	altitude,astronomy,atlasbend,cartridge,change,cut,density,firstsky,flight,keeperplate,lens,orbitals,radiance,reversal,steppe,surveycam,waal,wakepass,watershed	
+work/rut.py	1147		read first	storage	
+work/sailing.py	1015		read first		
+work/sailingwake.py	6160	Distant lug-sailed craft on the Aral, interpretation of the 1958 fishing photograph in the Uzbek audiovisual archives, 1-17373. A second source, 1-30095, informs the ca…	read first	cine,drift,onboard,passers,quay,sailwork	
+work/sailwork.py	17062	Two pairs of longshoremen. Land feet + loaded line in world coordinates; individual postures and reaching phases in the orthonormal basis of each pier. The arm and thig…	read first	cine,tension	
+work/saltation.py	7746	A slowed view of the moments after the wind starts. A short drag / gravity integration in mm. Lift timing and impacts are staged to be legible. An extra point cloud car…	read first	halite	
+work/sanandres.py	1309	Reconstruct the skyline of the modern San Andres Mountains looking WSW. World X is local south. World Y is local east. All dimensions in metres. In the distance a match…	read first	storage	
+work/sandglass.py	2222	Paired USGS 3DEP heights under the 2020 flight. The interactive loupe uses the measured surfaces, quantized to 1 cm. No animation between dates.	read first	storage	
+work/scenereview.py	1689	Proof of single revised scopes with the original 48 kHz mix. Mux the exact same picture packets sent to R3, with integer audio cuts. The master feature always uses the…	read first	recombine_test,reelmatch	
+work/scenes.py	7813		read first	alexandria,alluvium,anchorage,bitter,broad,cabinet,calpi,canoe,canopus,cine,clusia,codices,creel,drum,efflorescence,engrave,farshore,incision,mooring,orchard,otero,paper,pharos,postroad,quill,rill,sennit,shore,slatebed,southwest,syene,weir	
+work/scenic.py	3791	Listen-through mix for the secondary soundtrack. There is no dialogue detector here. Both score and physical highlights ride on their own faders.	read first	finalmix	
+work/score.py	41787	Original cue score for 循水而行. Local time in seconds from the first frame.	read first	scorelib	
+work/scorelib.py	12262	Score rendering engine. Each acoustic note uses a public-domain VSCO2 CE recording. The phase, timing, distance, articulation and orchestration of notes are scored loca…	read first	pitchmap	
+work/scratch.c	6040	Numerical source			
+work/screenpass.py	1374	Technical projection and sound checks; only creates QC notes, no release.	read first	cuebook	projection_run
+work/scribelens.py	2626	Camera on BM 92687. Scales in the field of the reference photograph.	read first		
+work/seachange.py	3049	Estimate wide camera sensitivity from spatial/angular coverage. Both 2x camera passes are evaluated on the 3840x1600 editorial frame. The two rows are the R2 walk and t…	read first	storage	
+work/seameasure.py	1357	Log an unrolled reference section, first north then along each visible arc.	read first		
+work/seasky.py	1050	Quick panorama crops to plan the azimuth of the shooting sky.	read first	storage	
+work/sedgeboard.py	2612	Make a six-frame slate from the actual plate linked to each tested lens.	read first	bankset,brook,brookfloat	
+work/selvage.py	2849	The worn folded selvage of the head wrap. Light catches only a few linen fibres. Free threads at the foot of the scarf responding to the same gust as their anchor.	read first	cine,sailwork	
+work/sennit.py	9180	A coconut-rib frame. The 30 contours and pigment falloff come from LOC 2010586182. Height, tilt, fastening and materials are interpretations. All coordinates are in met…	read first	areca,cine,islands,shorelight,storage	
+work/serialgate.py	6958	Lossless interlock for the camera roll on a machine with other activity. Open only two or three consecutive camera setups at a time. All cuts are on the 24 fps clock. V…	processes / file operations / dynamic code	cut,northlight	
+work/setdress.py	10075	Facing shops, coal haze, courtyard goods, curved glass and pumps.	read first	broad	
+work/setinventory.py	2006	Audit an independent Blender set file before packing it for distribution.	read first	storage	
+work/shadowproof.py	1203		read first	noshadow,storage	
+work/sheetcheck.py	4114	Evaluate the mesh before and after animation, separately from rendering.	processes / file operations / dynamic code	brook	
+work/shelltraces.py	3607	Survey silhouette and colour falloff around the long axis of individual shells, LOC 2010586182. Save shape parameters, no photographic maps.	read first	capearl,storage	
+work/shelves.py	2219	Look up the names of path-containing blocks in files created by the studio.	read first	bankset	
+work/shiner.py	1247	Proof legibility over the moving fish, with both arrangements.	read first	pressboat	
+work/shore.py	5959	The first and the last walk, interpretation of the USGS photograph. Relief comes from casts.py. Ground and water keys use metres, Y toward shore.	read first	cine,mineral,scenes,wash,weir	
+work/shore_v1.py	6446	The first and the last walk, interpretation of the USGS photograph. Relief comes from casts.py. Ground and water keys use metres, Y toward shore.	read first	cine,scenes,weir	
+work/shoreblend.py	4139	Wide-camera continuity test: recalculate the taller and shorter walks on the actual wet substrate, then dress the actors for the close camera. A new take on disk. Never…	read first	castproof,duskgrip,expedition,lens,shorestep,storage,walkproof,windwear,youngwind	
+work/shoredelivery.py	3547	Compare the images from the three self-contained scenes to direct photography of the production point cache. Reopen the published copy for its own sound check. No exter…	processes / file operations / dynamic code	fordlab,stepmeter	
+work/shorelight.py	5621	Worktable and two ends of a craft. Ancillary objects are set dressing.	read first	areca,cine	
+work/shoreline.py	1406	Spatial registration and shore reference, NASA Earth Observatory.	read first		
+work/shoremen.py	5306	Shipboard and pier details just at the resolving limit of the spectator lens.	read first	alluvium,cine,lading,quay,sailwork	
+work/shoreprint.py	10473	Vertical negatives for the key art. Keep the photographic positions and typography. The people in the art and the film should have the same hands. All scans use one com…	processes / file operations / dynamic code	cine,nightfield,onesheet,otero,storage,westcamera,windroom	
+work/shorestep.py	4097	Wet bank foot solver. Original capture timing and paths, soft heel, planted supporting foot, toe pivot, swing and longitudinal arch.	processes / file operations / dynamic code	expedition,figures,gaitlab,walkproof	
+work/shortcompare.py	1246	One rendering of both handles, compare two different cuts in the middle.	processes / file operations / dynamic code	pressboat	
+work/shortseal.py	2462	The 72 shared exposures between the teaser and J3.	read first	fallbinder,overture3,windroom	
+work/shuttercheck.py	3554	Find unexpected uniform rectangles with abrupt boundaries. The scan below intentionally includes dissolves and letterbox masks. Calibrate on the two 256-pixel blank col…	read first	voltage	
+work/sierra.py	15375	One ascent. Custom 3D camera on the southeastern side of Chimborazo. Coordinates in kilometres, aligned to UTM 17 S. Interior mesh in projected metres, smooth transitio…	read first	cornice,flight,lens,sierrafield	
+work/sierraab.py	1114		read first	flight,lens,sierra	
+work/sierrafield.py	6594	Chimborazo material survey. Registration in EPSG:32717. The large scale elevations are Copernicus GLO-30. The finer structure is a physically shaded reconstruction, not…	read first	storage	
+work/sightline.py	2658	Private VFR player timing test before the full-length print. Only the new stills are judged. The rest of the timebase stays blank. No placeholder can pass the signed pa…	read first	arcgraph,brook,brookunit,hatch,headgate,windroom	
+work/silhouette.py	1727	The inserted eyeline angle uses the smooth, continuous facial profile. The wider version is kept intact in basin/solstice for the published feature.	read first	downwind,duskgrip,expedition,storage,windwear,youngwind	
+work/silk.py	10747	Foreground tangles and adhering pondweed. A pendant bead hangs on a string and separates as the net decelerates. Time base is 144 fps.	read first	wetmotion	
+work/silvercurrent.py	7284	One continuous 59-frame, overcranked underwater shot. Coordinates in metres. Skeletal integration keeps the length of a curving midline, with the measured depth profile…	read first	abramis,lens	
+work/sixty.py	855		read first		
+work/skirts.py	2152	Fit the tunic to the swept surface of the wrapped thigh. Use the actual two deforming meshes, in world coordinates at each instant. No displacement is tied to the frami…	read first		
+work/skyfield.py	695	Crop native scene-linear star catalog values for the 360-degree camera.	processes / file operations / dynamic code	storage	
+work/skyfix.py	2572	Register starlight far more accurately than local optical flow can in the absence of bright ground texture or a point source in every window.	read first	registration	
+work/skyoptics.py	1536	Transmission of direct sunlight to a moving point above a spherical Earth. 2D path integral lookup, geometric altitude in km, direction cosine to zenith. Three-band app…	read first	storage	
+work/skywindow.py	7288	An auxiliary location test for machine-limited Cycles capture. The whole visible sky (including the sun, horizon, glint and surrounding clouds in all three lenses) keep…	processes / file operations / dynamic code	cine,lakestills,nightfield,reedangle,westcamera	
+work/slatebed.py	6521	Raking sunlight and stone. Read the inscription with the moving camera. The very small field has been scaled by a constant, including lamp and lens.	read first	cine,storage,wisps	
+work/slatebed_D.py	4012	Raking sunlight and stone. Read the inscription with the moving camera. The very small field has been scaled by a constant, including lamp and lens.	read first	cine,storage	
+work/slatebed_E.py	5791	Raking sunlight and stone. Read the inscription with the moving camera. The very small field has been scaled by a constant, including lamp and lens.	read first	cine,storage	
+work/slatecamera.py	1132		read first		
+work/sluice.py	12869	Exact start times and matching sensor records for the cut of the hands. The second print stays playable during preparation of the new material.	processes / file operations / dynamic code	brook,brookfloat,brookunit,contactprint,cut,editions,fallbinder,filmjoin,handstudy,hatch,reels,storage,thirdlight,windroom	
+work/soho.py	14985	Broad Street, London. John Snow's 1855 map and the facsimile of p. 44. The bottle and the consulting room are period evocations, not surviving artifacts.	read first	cine,codices	
+work/soundedit.py	38272	Field sound spot list for 循水而行. Negative cue times are local pre-laps.	read first	foley,friction,master_sound,palmsound,rollsound	
+work/soundproof.py	2934	Channel order, level and headroom verification of the actual AAC decode. No Virtual/HDMI surround playback hardware is assumed in this test.	processes / file operations / dynamic code	auditorium,exhibit,projection	
+work/sounds.py	1610		processes / file operations / dynamic code		
+work/soundstage.py	9400	Rehouse six original production sets with no script execution or external cache. This builder is not stored in the delivered scenes. All timing in frames at 24 fps.	processes / file operations / dynamic code	atelier,cyanotype	
+work/southwest.py	18537	A geographical perspective. Real relief, true colour, river masks and 3D-GloBFP 2020 building outlines. Distances in km. Civil structures are intentional scale models,…	read first	breakwater,cine,cypress,scenes,spans,storage	
+work/spancheck.py	2215	Nominal edge positions and hand measurements from the scene. This check is for the illustrative model. It makes no claim about an actual person's hand or the dimensions…	read first	brook,cuticle,storage	
+work/spans.py	15682	Identification silhouettes of the bridges and the riverfront. Civil outlines from Sentinel-2 and OpenStreetMap. Spans and structure interpreted at aerial scale. No engi…	read first	cine,southwest,storage	
+work/spanstudy.py	2243	Contact study for the two lines on the timber. Widths along the closed right hand model, in millimetres. Uses the exact smooth pressure coefficients at each frame of th…	read first	cuticle	
+work/sparseclock.py	2468	Test the sparse dialogue clock without touching the picture. Clone the NUT plate's exact sample times and encode each sample as a known grey level. Each decoded exposur…	processes / file operations / dynamic code	reelmatch	
+work/spillbox.py	29967	Locked comparison unit for the wooden divider. The opening dimensions drive the carving and the steady-state nappe. Each take is a full 3D exposure. Shared seed, moving…	processes / file operations / dynamic code	brook,brookfloat,brooklens,cine,cypress,graft,rill,wetstone,windroom	
+work/spindrift.py	3632	Calibrated surface patches and beads. Height of the contact moving up the hull sets the local launch impulse. No movement in screen space.	read first	capillary	
+work/splinepass.py	979		read first	mountainside,treesites	
+work/spotlight.py	1046	Full-precision picture, labels and end credits as they reach the printer.	read first	cut,flightstore,grade,titler	
+work/squarebook.py	3810	The street atlas for the offline companion. Pull stills directly from the camera negatives. Check RGB frames against the intact print manifest. Map pixels refer to the…	read first	squarecut,squarepoints,squareprint	
+work/squarecamera.py	10737	Rostrum lens looking down at the original lithograph and photographs. The two film passages use the complete rectangle of each digital frame. Film grain, hand-cranked c…	read first	squarecut,squarestock	
+work/squarecheck.py	5682	Independent decode and paper inspection for 电车开走以后. Compare every delivered picture with its signed original. In the street passages, check every decoded source exposur…	processes / file operations / dynamic code	squarecamera,squarefinish,squaretitles	
+work/squarecut.py	5480	电车开走以后. Native Academy-era digital print 1440×1080 at 24 fps. Keep every picture in the silent street view once in its original order. No material recorded on the audio…	read first	storage,tramgate	
+work/squarefinish.py	11307	Prepare the optical soundtrack, encode at original display size and assemble an independently playable film with chapter and credit metadata.	processes / file operations / dynamic code	editions,master_sound,recombine_test,squarecut,squareprint	
+work/squaremusic.py	8683	Music for 电车开走以后. A marker, a return, an empty beat. Performed with the VSCO 2 CE instrument voices of the main feature. A close piano, answers from across the street,…	read first	scorelib,squarecut	
+work/squarepoints.py	4820	Two present-day names, and an independent view of the square from the other side for the viewing room. Keep primary credits and original scans.	read first	squarecut,tramproof	
+work/squareprint.py	5736	Prepare, replay, and compare five reversible 4:3 reels. At display speed one frame is 1/24 s. Mux originals with closed GOP boundaries. A film which has no original aud…	processes / file operations / dynamic code	editions,squarestock,squaretitles	
+work/squaresound.py	12275	Four layers behind the silent film. Brass and steel, the wheels and the flange on a curve are modelled here. Market, wind, harbour, timber, fire and horses come from Bi…	read first	foley,squarecut	
+work/squarestock.py	1723	Full-resolution working rolls. No sharpening, cleaning or upsampling.	read first	squarecut	
+work/squaretitles.py	8197	Titles for the Algiers archive short. All type is laid on a 4:3 ground. Silent film passages have no superimposed words, reframe or simulated dirt.	read first	squarecamera	
+work/squareweb.py	640	Rehearse and review the offline viewing table locally.	processes / file operations / dynamic code	editions,storage	
+work/stages.py	10069		read first	cine,scenes,storage	
+work/stampedit.py	863	Seek across the isolated edit using the real cuts, not the source MP4.	read first	editmeasure	
+work/starfield.py	2867	The night over the first hearth. The star field is a Galactic-coordinate catalogue, set in sidereal rotation, an evocation rather than a dated sky.	read first	grade,lens	
+work/starplate.py	1021	Raw sky separation. The first plate is in galactic coordinates, the second in ICRS.	read first	storage	
+work/station_check.py	1341		read first	lens,orbitals	
+work/staywest.py	774	Preserve the remaining R2 cultural material before the second photography of the walk and the closer portrait.	read first	cut,handprojection,observatory,reels,ridgeprint,thirdlight	
+work/stepmeter.py	5001	Two sets of steps for the second screen. The cue sheet, dry attacks and two connected meshes all use the same sediment and the same 24 fps clock. No other sound layers…	processes / file operations / dynamic code	foley,storage,walkproof	
+work/steppe.py	4738	An oblique reconstruction of the setting of the Aral basin.	read first	lens	
+work/stereoscopy.py	4880	Feature-based two-view reconstruction, constrained by the published focal length of the original camera. Triangulation gives RELATIVE depth, in units of baseline. Disca…	read first	storage	
+work/stills.py	2084	Fast inspection frame server. Accepts seconds, f2392, shot names, a range A..B, or chapter letters with an initial +.	read first	grade,titler	
+work/stitchfield.py	3674	An identical physical gate, divided for lower memory requirements. The 160 pixel overlaps are for the denoiser, converging on a narrow 32 pixel gradient at each join. N…	read first	storage,sunkit	
+work/stockroll.py	1796	Read-only storage inventory for this production, skip any linked directory.	read first	storage	
+work/stoneprint.py	684	Simulate the final BT709 print with the titles while developing the slate.	read first	grade,stills,titler	
+work/storage.py	705		read first		
+work/straightedge.py	2301	The last millimetres of a sliding wooden rule. At frame 73 the rule has come completely to rest. Keep it still across the shutter and preserve the motion blur of the ca…	read first	storage	
+work/strain.py	1323		read first	surveycam	
+work/studywalk.py	2467	Measure crop-safe camera motion from each frame in the release cut.	read first	cut,options	
+work/summitgauge.py	1967	Probe local motion around natural landmarks on the mountain, and the differences after subpixel reprojection onto the preceding photograph.	read first		
+work/sunchase.py	4300	Resumable full-resolution close-up, all four windows share a 2400 x 1000 gate, 61 samples, 0.407 frame exposure, deformation and OIDN.	processes / file operations / dynamic code	stitchfield,sunkit	
+work/sundrift.py	2880	Distance haze matched to the sky, including at grazing incidence over water.	read first	cine	
+work/sundust.py	2417	Screen-space survey of the live, deformed hand and the charcoal marks.	read first	brook,cine,handstudy	
+work/sunkit.py	4090	Finite, resumable custody of the notebook walking insert, without touching other casts or the published files.	processes / file operations / dynamic code	handcall	
+work/sunseries.py	2019	Assess adjacent exposures across render devices and inspect the tracking sun.	read first	sunchase,sunkit	
+work/surveycam.py	7687	Physically move the camera through the relief of real location photographs. The high resolution plates are projected from their reference camera. All geometric depth is…	read first	lens,storage	
+work/swash.py	3242	Well balanced 2D shallow water on the lake margin, hydrostatic reconstruction at cell edges with positivity preserving Rusanov fluxes. The rising pulse is an artistic c…	read first	inlet	
+work/switchdesk.py	4827	Run local photographic takes one at a time. Select a complete exposure for the memory actually available. Resume only on a new frame or lossless reel boundary. No setti…	processes / file operations / dynamic code	handcall,reedstage,storage	
+work/syene.py	17329	Solar noon near Syene. A visualisation of Strabo 17.1.48, not a site survey. The southward deviation is intentionally very small and nonzero. The shaft, courses and dra…	read first	cine,rill,storage	
+work/tailortest.py	1474	Low memory dressing room for the foreground over-the-shoulder shot.	read first	anchorage,cine,gulls,voyager	
+work/takeproof.py	2419	Compare all local cinema keyframes with the originals in their own .blend. No geometry bake, no caches or reference files are required after the six sets travel.	read first	museum	
+work/teaserprobe.py	672		read first	reprise	
+work/tenbit.py	8669	Optional 10-bit clean projection master. Native 3840x1600, 24 fps, limited SDR. This preserves gradations and includes all sound mixes and both caption languages. No HD…	read first	projection,reels	
+work/tension.py	2815	Catenaries across La Cala, in metres. Use the same XYZ transformation for ship motion and belaying points. Rope take-up agrees with the dockhands.	read first		
+work/terraces.py	4511	Build continuous inverse-depth approximations for photographic projection. The C,D pair is also used as a separate test on a second part of the valley. Metric scale can…	read first	relief	
+work/terracevillage.py	6783	Villages. Lighting on the houses and the surrounding land is coupled by rendering a top-down elevation atlas before marching cloud and sun rays.	read first	basinlayers,lens	
+work/terracewalk.py	8951	The channel keeper. A fictional working figure on a curving bund in Sandra Mosconi's Yuanyang plate. Solve the camera twice, above and below the flooded rice paddy. All…	read first	gaitlab,storage,surveycam	
+work/theatremix.py	6023	Re-recording for the theatre. Master output interleaved FL FR FC LFE BL BR. The point narration occupies FC alone. Two glass-room reflections under the voice are at scr…	read first	charcoalsound,dub,finalmix,gallery,hullsound,hydrophone,microphone,wharfsound	
+work/thirdlight.py	3954	Private preservation of the R2 screening copies and the current masters. Called before revising the feature timeline or its rendering inputs. Reels and the big screenin…	processes / file operations / dynamic code	cuebook,reels	
+work/threadscore.py	7685	The long line. 60-second concertino, quotation on D A E and F/F sharp from the main score.	read first	dub,interlude,master_sound,score,storage	
+work/through.py	1059	One-pass worklist. Keep all finished camera frames and re-read the next setup before each roll.	processes / file operations / dynamic code	storage	
+work/tideline.py	5795	Screen-space occlusion survey for camera 3, not an image-processing pass. Regenerates each of the sedge leaves with the production random seeds. Models their blocking a…	processes / file operations / dynamic code	reedangle,stepmeter,storage	
+work/titler.py	29334	Optical titles and map annotations. All sizes are for the 3840×1600 master. Origin at top left. Text is rasterized on an oversampled baseline then cached.	read first	astronomy,grade,harbourlabel,parallels,roadmark	
+work/topsoil.py	5672	Sub-grain surface of a compacted bed, fit to the moving grains. Retain surface grains for the render. The matrix fills their interstices. Check the change against the p…	read first	storage	
+work/touchlab.py	2314		read first	stepmeter	
+work/traces.py	34270	A shot-specific reading track for the offline local screening room. The frame starts and soft transitions come from the same EDL as the film. Film observations live her…	read first	cuebook,cut,guidewords,register	
+work/tracksplit.py	4859	Print dialogue, underscore, effects from the original broadcast session. Keep the print-master detector and shared limiter curve on all three stems. An integer-domain c…	processes / file operations / dynamic code	finalmix,storage	
+work/tradewind.py	15543	Marine motion on a moving rig, in SI units. Boat heads north in local axes, outrigger on the port (windward) hand. Four short-crested bands and refracted swell. FFT til…	read first	sailing,storage	
+work/tradewind_v1.py	15145	Marine motion on a moving rig, in SI units. Boat heads north in local axes, outrigger on the port (windward) hand. Four short-crested bands and refracted swell. FFT til…	read first	sailing,storage	
+work/tramgate.py	1907	Map and inspect the scanned 1903 material without touching its audio. The original digital frame numbers are kept, including the held images.	read first		
+work/tramproof.py	3436	Credits, digital file hashes and photographic contact positives for Algiers.	read first		tramresearch
+work/treelapse.py	5701	Apply local survey ranges to the 2025 forest fraction. Vegetation placement is synthetic.	read first	upland	
+work/treesites.py	4221	Crown-field LOD for the two simulated flights. The saved array is made up of possible locations, grouped into patches in world coordinates. No jittering, re-sampling or…	read first	basinlayers	
+work/tributary.py	8501	A second survey of the mountain beside the stream. Preserve the horizontal registration and natural relief scale of the earlier layers. The vertical of the heights can…	read first	villageread,watershed	
+work/typecheck.py	2163	Check all actually rendered text layers instead of assuming Blender has selected the correct font. Frames are 1920x800 render previews.	read first	cuebook	
+work/typetest.py	1919		read first	contactprint,lowerthird	
+work/unguis.py	2666	A second nail plate for the same hand. Worn distal rim, bed visible through the centre, a little dirt on the trailing edge. Surgical changes to pigmentation and surface…	processes / file operations / dynamic code	brook,cuticle,keratin	
+work/upland.py	4103	Environment survey of montane forests and páramo on the western slope of the Eastern Cordillera, Carchi.	read first	storage	
+work/vapor.c	8679	Numerical source			
+work/videocard.py	2625	Exercise the consumer hardware decode path on the local files. Take one unscaled scan per second plus chapter starts. Compare the decoded pixel values with the software…	processes / file operations / dynamic code	cuebook,cut	
+work/village_light.py	1194	A small orthographic depth buffer for the hamlet. Metres relative to 1,920 on an exaggerated Z axis. One texel every forty centimetres.	read first	villageread	
+work/villageread.py	5211	The valley beneath the scanned map. Process part of 3D-GloBFP tile 2138 and bring the terrain, the potential runoff path and clusters of buildings into identical coordi…	read first	storage	
+work/villageyard.py	3549	Coordinates for the shot above the Hani terraces. Sourced roofs and outlines inhabit the same UTM frame as the terrain and water network.	read first	basinlayers,storage	
+work/voltage.py	4877	Scan each optical print for local flashes and decoder damage. Read all three 10-bit planes natively, store a thumbnail for each frame. A candidate is interesting if it…	read first	contactprint	
+work/voyager.py	6380	An anonymous voyager at the quay. Camera views the back of a turban, travel cloak, satchel strap and tunic. Garments constructed at body scale.	read first	cine,hairtie,linendrape,selvage	
+work/vsebasics.py	3889	Shared code used by the edit build and its independent Blender checks.	processes / file operations / dynamic code	storage	
+work/vsecolors.py	1990		read first	cuebook,storage	
+work/vsehunt.py	1143		read first	editmeasure	
+work/vseprobe.py	520		read first		
+work/waal.py	5667	The Waal at Lent. Continuously registered Dutch DSMs in survey metres. The gold lines are editorial annotations of the two dike alignments.	read first	lens	
+work/waggon.py	10652	Broad Street insert. Twin iron-shod wheels, rollover calculated from the same cobble samples used by broad.street. Snow 1855, p 44, describes a cart. Neither its design…	read first	cine,rut,storage	
+work/wakepass.py	5896	An angled sky reflection over Mejit. Separate the crests visually as they turn and cross. A selection of fronts is shown at accelerated speed.	read first	littoral	
+work/walkproof.py	3071	Measure joint contact on the actual MDD surfaces at shutter centre, metres.	processes / file operations / dynamic code	gaitlab	
+work/wandering.py	3442	Apparent positions of bright stars on the ice-age plate. Equatorial sources in ICRS, not precessed to J2000. Sky put in motion at render time.	read first	starplate	
+work/wash.py	4671	Lake wash. Cache generated from the scanned terrace with swash.py.	read first	cine,scenes,storage	
+work/waterbench.py	761		read first		
+work/waterfilm.py	1257	Water near the bow, sampled at exact exposure centres; retaining the displacement, horizontal chop and the wave elevation for contact tests.	read first	inland,storage	
+work/watergate.py	1231	Mark wave mesh vertices potentially visible through the notebook camera. Cross-check against the interpolated lens, the wave height bound, and an extra border for defoc…	read first	castproof,storage	
+work/waterpath.py	3761	Worst-case order and skin separation over the continuous phase interval. All animations used by Cycles linearly interpolate the sampled harmonics. Bounding a quadrature…	read first	sheetcheck	
+work/watershed.py	8645	A cinematic relief model for the GIS sequence. Three registered grids in EPSG 32648.	read first	flight	
+work/wavepass.py	7958	Field ripples on a photograph from Yuanyang. Estimate high frequency reflectance on open water, evolve directional modes at finite depth, then put those differences thr…	read first	storage,terracewalk	
+work/way.py	2093	Invert the last camera frame of the river and scribe the course in real units.	read first	storage	
+work/weakcopy.py	1397		read first	soundstage	
+work/weir.py	22175	A compact carved irrigation divider in the field. Units in m. The flowing surface uses a ballistic nappe with capillary oscillations and independent gravity waves. Cine…	read first	cine,scenes	
+work/weirproof.py	7088	A succession of independent flights within the period of the shot. The old sheet, camera and clock stay intact. Every ejected drop receives a fresh starting point, velo…	read first	brook,flowscan,millhouse,spillbox,windroom	
+work/westSail.py	6141	Photograph overlapping zones of a single true Cycles frame at full resolution. Backup path for a device unable to allocate full-frame denoiser buffers. All zones use th…	processes / file operations / dynamic code	cine,nightfield,storage,westcamera,westcompare	
+work/westcamera.py	8236	A new performance photographed with the original, frozen Otero set. Run inside Blender on a private copy. No automatic Python from a .blend.	processes / file operations / dynamic code	cine,nightfield,otero,storage	
+work/westcompare.py	3209	Measure scene lighting stability, palm and head profiles on the actual signed 16-bit PNG. Matching widths with and without the closer cast.	read first	storage	
+work/westernbook.py	5109	Acquisition ledger for the final five seconds on Lake Otero. The first unit and second unit share the same wide set, focal length, shutter, film gate and clouds. Valida…	processes / file operations / dynamic code	cut,handcall,storage,thirdlight,westcompare	
+work/westrelease.py	1239	Bind the chosen 16-bit post-OIDN positive frames to the delivery print. For rendered shots, a named process in the cut points to a versioned directory of developed posi…	read first	cut,westernbook,windroom	
+work/westtake.py	6411	Short rolls for Otero. Each shot keeps the same lens, lighting, aperture, colour transform and denoiser. Check each linear file, retain its provenance and delete the sc…	processes / file operations / dynamic code	handcall,windroom	
+work/wetmotion.py	5514	Shape and exposure of a wet monofilament web at the instant it rises out of the lake. Coordinate frames travel with the animal. The spin of the net and 3-D bend of the…	read first	netshelf	
+work/wetqc.py	3879	Watch moving pictures for stutter, unstable water edges and texture boil. Take small patches at forward/backwards-consistent points. Keep the motion of the water itself…	read first		
+work/wetstone.py	15498	The face and edge of the channel. Scale in metres. Darkening follows the damp moss. Drops sit on the actual, eroded rock.	read first	brook,cine,rill	
+work/wharfsound.py	2406	Approach to Chaotianmen. Distant diesels, rubbing hulls and a short resonant call. Scored as atmosphere; no location recording is claimed for Chongqing.	read first	finalmix,foley	
+work/windaccept.py	1099	Accept proof frames as camera negatives if both pages are identical.	processes / file operations / dynamic code	westtake	
+work/windcompare.py	1591	Distinguish drift in the 3-D stage, exposure or colour processing from the expected change in sampling noise between a GPU and CPU.	read first	westcompare,windroom	
+work/windforest.py	6462	Depth-tested front surfaces of small irregular crowns on the measured slope. The level of detail and individual positions are constant for a shot.	read first	lens,mountainriver,storage	
+work/windglass.py	1446	Trace a synthetic grid or moire pattern to a specific simulation pass.	read first	gypsumflight	
+work/windroom.py	11390	A full-gate floating-point exposure split cleanly from its development. Do not retain two GPU/CPU runtime arenas at the same time on this workstation. Uses the original…	processes / file operations / dynamic code	cine,lakehouse,nightfield,storage,westcamera	
+work/windwear.py	4752	Tension of the hide, drag of small folds at each step, and loose guard hairs where the back-lit shoulder passes over the reflected sun. All measurements are local offse…	read first	figures,skirts	
+work/wingsdata.py	1578		read first	atelier,blueprint	
+work/wisp.py	2584	Fine suspended material, moving through the light column in world space.	read first	hyaline	
+work/wisps.py	4406	A fan of bent fibres and the scattering of loose stone dust. Local space ~5.3:1.	read first	cine,palmmotion	
+work/wisps_F.py	3385	A fan of bent fibres and the scattering of loose stone dust. Local space ~5.3:1.	read first	cine	
+work/workingcut.py	1322	Make a short synchronous proof using the current reel positions and mix.	processes / file operations / dynamic code	printfilm	
+work/worlddata.py	1377	Multiscale maps for the astronomy and cylindrical-projection passages.	read first		
+work/yardgeometry.py	5243	Extrude the selected footprints, cut roof facets on the principal axis and bury the base of each house across the sloping land. Height estimates produce massing. Pitch,…	read first	villageyard	
+work/youngwind.py	14086	A separate miniature profile for the oblique camera at lake level. All proportions, eyes, clothes and motion are synthetic. Coordinates in mm in the moving head frame,…	read first	drape,expedition,figures	
