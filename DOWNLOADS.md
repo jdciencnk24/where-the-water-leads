@@ -2,15 +2,19 @@
 
 **[直接下载随身版，完整 9 分 53 秒，约 100 MB](https://github.com/jdciencnk24/where-the-water-leads/releases/download/v1.0.0/01-Film-Headphones.mp4)**
 
-手机或流量有限时选 **01**。电脑上看、选英文字幕或切换声音时选 **02**。这两份都可以单独播放。
+手机或流量有限时选 **01**。电脑上看、选英文字幕或切换声音时选 [**02 高清版，约 842 MB**](https://github.com/jdciencnk24/where-the-water-leads/releases/download/v1.0.0/02-Film-HD.mp4)。这两份都可以单独播放。
 
-**制作资料可以从[工作台](STUDIO.md)进入。** [巡水人 Blender 试镜工程](Waterkeeper.blend)、[制作源码](27-Studio-Sources.zip)和[配乐、字幕、数据](28-Production-Data.zip)也随仓库提供。发行附件分批上架。下载前请在 [Releases](https://github.com/jdciencnk24/where-the-water-leads/releases) 核实对应文件已经出现。分卷请等同一编号全部到齐后再还原。
+**制作资料可以从[工作台](STUDIO.md)进入。** [巡水人 Blender 试镜工程](Waterkeeper.blend)、[制作源码](27-Studio-Sources.zip)和[配乐、字幕、数据](28-Production-Data.zip)也随仓库提供。
+
+四组发行共 151 个附件，合计 31.766 GB。只看电影，下载一个版本就够了。
+
+[影片与放映厅](https://github.com/jdciencnk24/where-the-water-leads/releases/tag/v1.0.0)　·　[Blender 工程与制作素材](https://github.com/jdciencnk24/where-the-water-leads/releases/tag/v1.0.0-studio)　·　[4K 与三片连映](https://github.com/jdciencnk24/where-the-water-leads/releases/tag/v1.0.0-screen)　·　[数字影院 DCP](https://github.com/jdciencnk24/where-the-water-leads/releases/tag/v1.0.0-cinema)
 
 - 课堂上想从脚印讲到分水木，可带上 **02、10、11**，配合[镜头表](shots.csv)回到每个出处。
 - 想连看三部，选 **33**。想单独看两部雨的短片，选 **03、04**。
 - 电视上看带中文字幕的 4K 版，选 **31**。具备 HEVC Main 10 播放能力、想自由切换字幕时选 **32**。
 - 想在 Blender 里逐镜头查看剪辑，选 **02、26、32**。查看分水、雨滴或钢琴的独立工程，选对应的 **22、23、24**。
-- **41** 供数字影院整包导入。请等全部 80 卷到齐，解包后先读 `Cinema/放映说明.md`，保留原有文件名和目录。
+- **41** 供数字影院整包导入。请先下载[全部 80 卷](#part-41)，解包后读 `Cinema/放映说明.md`，保留原有文件名和目录。
 
 **English** · [Full film, headphones](https://github.com/jdciencnk24/where-the-water-leads/releases/download/v1.0.0/01-Film-Headphones.mp4) · [HD with English subtitles](https://github.com/jdciencnk24/where-the-water-leads/releases/download/v1.0.0/02-Film-HD.mp4) · [English SRT](film.en.srt). For 4K with selectable English subtitles, choose 32. Use 33 for the complete three-film screening. Each numbered item has its own link below. Download all volumes of a split ZIP and open the first in 7-Zip, or use the standalone Python tool. Read [credits and licences](CREDITS.md) before reusing individual materials.
 
